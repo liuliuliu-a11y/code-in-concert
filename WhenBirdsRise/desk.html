@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>群鸟起飞时 · 合奏厅</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#082323;--pale:#efecd8;--gold:#f0c37a;--dull:#abc4b9;--rule:#c9ebcb22;--serif:"Noto Serif SC","Source Han Serif SC","STSong","SimSun",serif;--side:clamp(248px,20vw,310px);--lh:clamp(29px,calc((100vh - 345px)/16),45px)}
+body{margin:0;background:radial-gradient(100% 160% at 10% 0,#18433e 0,transparent 58%),linear-gradient(129deg,#0c2826,#071e20 70%,#082324);color:var(--pale);font:14px/1.45 "Microsoft Yahei UI","PingFang SC",system-ui,sans-serif;min-height:100vh;font-variant-numeric:tabular-nums}
+.wrap{width:min(95%,1590px);margin:auto;display:grid;grid-template-columns:var(--side) 1fr;gap:clamp(23px,3.1vw,67px);padding:clamp(18px,3.5vh,52px) 0 20px}
+button,select{color:inherit;background:transparent;border:0;font:inherit;padding:0;cursor:pointer;transition:.16s}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:hover{color:var(--gold)}
+h1,h2,h3,p,figure{margin:0;font-weight:normal}
+header{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+header small,.upper{color:var(--gold);letter-spacing:.12em;font:small-caps 13px/1.2 Georgia,serif}
+h1{font:500 clamp(27px,2.5vw,40px)/1.4 var(--serif);letter-spacing:.08em}
+header small{letter-spacing:.12em}
+aside .cover{box-shadow:0 10px 25px #00151470;display:block;width:100%;height:auto}
+aside{min-width:0}
+nav{margin-top:clamp(16px,2.7vh,36px)}
+nav h3{display:flex;justify-content:space-between;font-size:13px;padding:0 9px 10px;color:var(--gold);border-bottom:1px solid #d9d5a645}
+nav small{font:italic 14px Georgia;letter-spacing:.02em}
+nav button{display:flex;align-items:center;gap:15px;height:clamp(27px,calc((100vh - var(--side) - 168px) / 13),45px);padding:0 10px;width:100%;font-size:14px;border-bottom:1px solid var(--rule);color:#cdded6;position:relative}
+nav button.active,nav button:hover{color:#ffda93;background:#eed39c12}
+nav button:before{content:'';height:5px;width:5px;transform:rotate(45deg);background:#abded737}
+nav button.active:before{background:var(--gold);box-shadow:0 0 7px #f4c37d91}
+nav button span{margin-left:auto;font:13px Consolas,monospace;color:#9abbaf}
+nav button.active span{color:var(--gold)}
+.upper{font-size:14px;letter-spacing:.22em;white-space:nowrap}
+main{min-width:0}
+.brand{display:flex;align-items:center;margin-left:auto;color:var(--dull);gap:10px;letter-spacing:.16em;font-size:13px}
+.brand svg{width:40px;fill:var(--gold)}
+.transport{display:flex;align-items:center;gap:13px;margin:clamp(16px,2.7vh,30px) 0 12px}
+.transport button{border-radius:50%;display:grid;place-items:center;flex:0 0 28px;width:28px;height:36px}
+.transport button svg{width:19px;fill:currentColor}
+#play{flex:0 0 54px;height:54px;background:var(--gold);color:#122f2b;box-shadow:0 0 24px #dbbc7514}
+#play:hover{background:#ffdda3;transform:scale(1.04)}
+#play svg{width:24px}
+#seek{position:relative;flex:1 1 25%;height:54px;margin:0 9px;min-width:60px;display:flex;align-items:center}
+#seek input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer;touch-action:none}
+#seek:focus-within{outline:1px dashed var(--gold)}
+#seek canvas{width:100%;height:100%}
+#time{font:17px/1.7 Consolas,monospace;color:#fbdb99;min-width:57px}
+#time span{display:block;font-size:12px;text-align:center;color:var(--dull)}
+.about{display:flex;gap:15px;align-items:center;min-height:48px;padding:11px 0;border-bottom:1px solid #caddb936;border-top:1px solid #caddb936}
+#caption{color:#cadbd1;font-size:14px}
+#section{font:500 20px/1.4 var(--serif);color:#ffcf81;letter-spacing:.08em;white-space:nowrap}
+#mobile{display:none}
+#metric{white-space:nowrap;color:var(--dull);margin-left:auto;font-size:13px}
+.toolbar{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:15px 0 11px;font-size:13px}
+.toolbar button{padding:5px 12px;line-height:1.3;border-radius:3px;border:1px solid #99cdb23b;color:#cde3d8}
+.toolbar button:hover,.toolbar button.on{color:var(--pale);border-color:#f5d49a87}
+.toolbar button.on{background:#f5cc7f18;color:#ffdb99}
+#mixinfo{color:#bbd4cc;margin-left:auto}
+#state{display:none;color:var(--gold);padding:5px 0}
+#state.bad{color:#ffa08c}
+.grid{--name:123px;--sw:32px;--live:75px;--meter:64px}
+.grid .row{height:var(--lh);border-top:1px solid #b8dfce12;display:grid;grid-template-columns:var(--name) var(--sw) var(--sw) var(--live) minmax(50px,1fr) var(--meter);align-items:center;color:var(--pale);position:relative}
+.grid .row:last-child{border-bottom:1px solid var(--rule)}
+.grid .row.group{border-top:1px solid #cde3b939}
+.grid .row:last-child{border-top-color:#eacc8540}
+.grid .row.bg{background:#b5f3cd04}
+.grid .th{height:27px;font-size:12px;color:#a8c2b9;text-align:center;border-top:0}
+.grid .th span:nth-child(1){text-align:left}
+.name{display:flex;gap:10px;align-items:center;text-align:left;color:#ddede6;transition:opacity .12s}
+.name i{width:8px;height:8px;background:var(--tint);border-radius:50%;transition:box-shadow .14s}
+.name.active{color:var(--tint)}
+.name.active i{box-shadow:0 0 9px var(--tint)}
+button.switch{width:24px;height:22px;display:grid;place-items:center;justify-self:center;border:1px solid #b1e3c82e;border-radius:3px;color:#a5bdb8;font:12px "Microsoft Yahei UI",sans-serif}
+.switch:hover{color:#fde2b4;border-color:var(--gold)}
+.switch[aria-pressed=true]{color:#14231f;background:#f7cf86;border-color:#eabb76}
+.switch.mute[aria-pressed=true]{color:#300d08;background:#ee9477;border-color:#de805c}
+.off .name,.off .note{opacity:.43}
+.note{color:var(--tint);text-align:center;font:14px Consolas,monospace;white-space:nowrap}
+.meter{background:#afdfc315;height:4px;margin-left:15px;border-radius:2px;overflow:hidden}
+.meter b{display:block;width:100%;height:100%;background:var(--tint);transform-origin:left;transform:scaleX(0)}
+.trackfield{position:relative}
+#staff{position:absolute;top:0;bottom:0;left:calc(var(--name) + 2 * var(--sw) + var(--live));width:calc(100% - var(--name) - 2 * var(--sw) - var(--live) - var(--meter));height:100%;pointer-events:none}
+.guide{display:flex;gap:8px 18px;flex-wrap:wrap;color:#a7c6bd;line-height:1.6;padding-top:14px;font-size:12px}
+.guide strong{font-weight:normal;color:#ffe1a5}
+#reset{margin-left:auto}
+#meta{display:none}
+#help{font-size:12px;color:#aac8bf;line-height:1.5;margin-top:13px}
+#help button{text-decoration:underline;text-underline-offset:3px}
+#help p{margin:8px 0;max-width:61em}
+@media(max-width:1190px){.wrap{--side:215px;width:96%;gap:25px}.grid{--name:105px;--live:56px;--meter:54px}.note{font-size:12px}.name{font-size:13px}.toolbar{gap:6px}.toolbar button{padding:5px 9px}.brand{gap:5px}.brand svg{width:29px}#caption{font-size:13px}.about{gap:12px}header small{font-size:12px}}
+@media(max-height:810px){:root{--lh:clamp(26px,calc((100vh - 286px)/16),33px)}.wrap{padding:14px 0;--side:228px}.transport{margin:10px 0}.toolbar{margin:10px 0 5px}nav{margin-top:14px}nav button{height:clamp(25px,calc((100vh - var(--side) - 83px)/13),37px)}.guide{padding-top:8px}.about{padding:5px 0}#help{margin-top:8px}}
+@media(max-width:920px){.wrap{display:block;position:relative;width:94%;padding-top:16px}.brand svg,.brand span,nav{display:none}aside .cover{position:absolute;top:12px;left:0;width:64px;height:64px}header{padding-left:79px;min-height:60px;display:block}header small{display:block}.transport{gap:7px}.about{display:grid;grid-template-columns:auto 1fr;gap:4px;min-height:80px}#caption{grid-column:span 2;min-height:37px}#metric{grid-row:1;grid-column:2}#section{display:none}#mobile{display:block;color:var(--gold);background:var(--ink);padding:3px 0}.toolbar{flex-wrap:wrap}#mixinfo{font-size:12px}.grid{--name:99px;--live:54px;--meter:40px}.guide{gap:4px 13px}.row{--lh:35px}#help{margin-top:12px}}
+@media(max-width:560px){:root{--lh:34px}.wrap{width:94%}.grid{--name:86px;--live:35px;--meter:0px;--sw:29px}.name{gap:6px;font-size:12px}.name i{width:6px;height:6px}.note{font-size:11px}.th span:last-child,.meter,.pc{display:none}.toolbar button{padding:5px 8px;font-size:12px}.toolbar{gap:5px}.toolbar #mixinfo{width:100%;margin:0}.transport{gap:4px}.transport button{flex-basis:22px}#play{flex-basis:45px;height:45px}.about{min-height:90px}#time{font-size:15px;min-width:44px}#seek{margin:0 4px}header small{font-size:11px}.guide{font-size:11px}#staff{border-right:none}}
+#entrance{color:#ffc477;border-color:#e7ac576b;margin-left:2px}#entrance[hidden]{display:none}#mixinfo{white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<aside>
+<img src="data:image/png;base64,%%COVER%%" class="cover" alt="群鸟从圆号中飞出，山谷里升起朝阳">
+<nav aria-label="选择乐段"><h3>乐段索引<small>13 passages</small></h3><div id="chapters"></div></nav>
+</aside>
+<main>
+<header><h1>群鸟起飞时</h1><small>WHEN THE BIRDS RISE &nbsp; / &nbsp; CODEX</small>
+<div class="brand"><svg viewBox="0 0 73 51"><path d="M0 1Q18 2 37 23L45 21Q49 13 73 6Q60 13 50 28Q34 31 18 49L28 33 5 43 31 26Q16 9 0 1"/></svg><span>合奏厅</span></div></header>
+<div class="transport">
+<button id="prev" title="上一段" aria-label="上一段"><svg viewBox="0 0 24 24"><path d="M5 4h2v16H5zM20 4 8 12l12 8z"/></svg></button>
+<button id="play" aria-label="播放" title="播放 / 暂停"><svg viewBox="0 0 24 24"><path id="symbol" d="M6 3 21 12 6 21Z"/></svg></button>
+<button id="next" title="下一段" aria-label="下一段"><svg viewBox="0 0 24 24"><path d="M17 4h2v16h-2zM4 4l12 8-12 8z"/></svg></button>
+<div id="seek"><canvas id="wave"></canvas><input id="scrub" type="range" min="0" max="235" value="0" step="0.01" aria-label="播放位置"></div>
+<div id="time"><b id="pos">00:00</b><span>03:55</span></div>
+</div>
+<div class="about">
+<h2 id="section"></h2><select id="mobile" aria-label="选择乐段"></select>
+<p id="caption"></p><span id="metric"></span></div>
+<div class="toolbar" id="presets">
+<button data-group="all">全体合奏</button><button data-group="winds">木管</button><button data-group="bow">弦乐</button><button data-group="lights">竖琴与钟琴</button><button data-group="beat">节奏组</button>
+<button id="entrance" hidden>跳到入场</button><span id="mixinfo">全部开启</span>
+</div>
+<div id="state" role="status"></div>
+<section class="grid">
+<div class="row th"><span>演奏声部</span><span>独奏</span><span>静音</span><span>音高</span><span>实时乐谱</span><span>电平</span></div>
+<div class="trackfield"><div id="rows"></div><canvas id="staff"></canvas></div>
+</section>
+<div class="guide"><span><strong>独</strong> 可多选，拼出你想听的组合</span><span><strong>点乐器名</strong> 跳至下次起音</span><span class="pc"><strong>空格</strong> 播放或暂停</span><span class="pc"><strong>←　→</strong> 移动五秒</span><button id="reset">恢复全部声部</button></div>
+<div id="help"><button id="why" aria-expanded="false">关于这次演奏</button>
+<div id="meta"><p>15 条乐器声部与 1 条共用混响。从 48 kHz、24 位分轨无损分段读取。小节线会随着实际的速度变化移动，金线经过一颗音时，就是它的起点。独奏会隔离共用混响。静音仅关闭所选轨，其他轨仍保留各自信号，包括共用混响。</p><p>本曲采用原创逐音乐谱数字演奏。乐器单音取自 Versilian Studios 的 VSCO 2 CE 与 VCSL 采样库，以 CC0 授权。</p></div>
+</div></main></div>
+<script>
+'use strict';
+const score=%%MUSIC%%;
+%%PLAYER%%
+</script>
+</body></html>

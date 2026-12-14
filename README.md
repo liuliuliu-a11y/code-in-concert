@@ -4,6 +4,10 @@
 
 两首用代码写成的器乐曲。这里可以读逐音乐谱，拆开声部听，也能从乐器单音重新演奏。
 
+[下载完整源码与素材](https://github.com/liuliuliu-a11y/code-in-concert/archive/refs/heads/main.zip)　·　[钢琴重建步骤](BorrowedHands/README.md)　·　[合奏厅与 MV 重建步骤](WhenBirdsRise/README.md)
+
+解压后，在任意一首的目录里双击 **run.cmd** 即可重建。初次运行需要联网安装依赖，乐器录音和图像已包含在这个仓库中。
+
 ## 01　借来的手 · Borrowed Hands
 
 [钢琴独奏](BorrowedHands/)　·　2′53″　·　6/8 拍　·　58 小节　·　594 次触键
@@ -18,9 +22,13 @@
 
 [室内乐合奏](WhenBirdsRise/)　·　3′55″　·　15 个演奏声部　·　98 小节　·　3,247 个音符与击奏事件
 
+[![云海之上的合奏](WhenBirdsRise/score/concert.jpg)](WhenBirdsRise/)
+
 一支单簧管发出第一声。长笛在山谷另一头回应。到 02:45，开头的呼唤和圆号的长句一起舒展开。最后一次，长笛没有等到单簧管吹完。
 
-[分轨 MIDI](WhenBirdsRise/score/Birds.mid)　·　[逐音表](WhenBirdsRise/score/events.csv)　·　[段落索引](WhenBirdsRise/score/cues.csv)　·　[演奏笔记](WhenBirdsRise/score/notes.md)
+[配器与旋律](WhenBirdsRise/music.py)　·　[分轨 MIDI](WhenBirdsRise/score/Birds.mid)　·　[逐音表](WhenBirdsRise/score/events.csv)　·　[段落索引](WhenBirdsRise/score/cues.csv)　·　[演奏笔记](WhenBirdsRise/score/notes.md)
+
+[合奏厅](WhenBirdsRise/desk.js) 可以在浏览器里同时播放 16 条无损分轨。重建完成后打开 `build/delivery/listening/合奏厅.html`，点「群鸟起飞」，把小提琴和圆号分别切到独奏，听两支主题如何叠在一起。
 
 ## 演奏与素材
 

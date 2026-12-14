@@ -71,4 +71,3 @@ if __name__=='__main__':
     missing=[r['file'] for r in bank if not (ASSETS/r['file']).is_file()]
     print('missing',len(missing),missing[:10])
     if missing:raise SystemExit(1)
-
