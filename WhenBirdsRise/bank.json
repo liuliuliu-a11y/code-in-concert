@@ -1,0 +1,6365 @@
+[
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v1_rr1_sum.wav",
+  "bytes": 1825324,
+  "hash": "c02251ea67183260dd5f3b4cca97eeb0e8f23bed",
+  "file": "cla/DCClar_susLong_A#2_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+  "bytes": 1909388,
+  "hash": "4ab307dd0c82ce0900eb7439bdb8d0a1008d4034",
+  "file": "cla/DCClar_susLong_A#2_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav",
+  "bytes": 1599888,
+  "hash": "f8db827226f661779d8965737fa0850d8275be9a",
+  "file": "cla/DCClar_susLong_A#3_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav",
+  "bytes": 1791140,
+  "hash": "c80415402c31b050eb51796e17fba541a24a57a0",
+  "file": "cla/DCClar_susLong_A#3_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v1_rr1_sum.wav",
+  "bytes": 1996064,
+  "hash": "27315505c21685cdc911e3ae30ce8712c712da26",
+  "file": "cla/DCClar_susLong_A#4_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v2_rr1_sum.wav",
+  "bytes": 1823220,
+  "hash": "4250227b229f8f94ea73ecb3ff4e996bfa1cf91b",
+  "file": "cla/DCClar_susLong_A#4_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v1_rr1_sum.wav",
+  "bytes": 806612,
+  "hash": "22e4849edce9f5f75473852d71b1a71e75502505",
+  "file": "cla/DCClar_susLong_D2_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v2_rr1_sum.wav",
+  "bytes": 1689164,
+  "hash": "e435f825232aff390c93e0462d9e93e9e488d7ed",
+  "file": "cla/DCClar_susLong_D2_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav",
+  "bytes": 2230948,
+  "hash": "8f3f973a0d69c3c721f1eb8b27f208c80bd17ceb",
+  "file": "cla/DCClar_susLong_D3_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav",
+  "bytes": 1876188,
+  "hash": "dfffae60b3793d9687b2cb2c9b3850f593c723c6",
+  "file": "cla/DCClar_susLong_D3_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav",
+  "bytes": 1987372,
+  "hash": "c3284691eb2dfe4f1be1b116b804a2e41062bb9c",
+  "file": "cla/DCClar_susLong_D4_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav",
+  "bytes": 2047596,
+  "hash": "9efaf747591d3c39b7b6e87a077963a1ac71ae45",
+  "file": "cla/DCClar_susLong_D4_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v1_rr1_sum.wav",
+  "bytes": 1692352,
+  "hash": "ee07579d393b6c9a43aaf65f375d2012c3d0c774",
+  "file": "cla/DCClar_susLong_D5_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v2_rr1_sum.wav",
+  "bytes": 1772224,
+  "hash": "d2c1fa23c73a15d50b581b6f83aa9e56e7e01a0c",
+  "file": "cla/DCClar_susLong_D5_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v1_rr1_sum.wav",
+  "bytes": 1025344,
+  "hash": "0e30b7890f8c35943fa4eb693c704ce5c595acec",
+  "file": "cla/DCClar_susLong_F#5_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v2_rr1_sum.wav",
+  "bytes": 1252444,
+  "hash": "5e103799bb30ef1afa405511230c852b942a9d7c",
+  "file": "cla/DCClar_susLong_F#5_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v1_rr1_sum.wav",
+  "bytes": 1527412,
+  "hash": "a8b913d7e923c58f150e757f1748da37c80587b4",
+  "file": "cla/DCClar_susLong_F2_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v2_rr1_sum.wav",
+  "bytes": 1835164,
+  "hash": "090db5da13fb0ec67673b6a656887644c923d341",
+  "file": "cla/DCClar_susLong_F2_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav",
+  "bytes": 1762976,
+  "hash": "31ac755ac1dff319c409505d26706d9851bb7e92",
+  "file": "cla/DCClar_susLong_F3_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav",
+  "bytes": 2069572,
+  "hash": "1a445b0610a060c571574916d140344fc60922b2",
+  "file": "cla/DCClar_susLong_F3_v2_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav",
+  "bytes": 2034208,
+  "hash": "04e3a4727ee49ff915baeb65c1d32ee4e9ec37e2",
+  "file": "cla/DCClar_susLong_F4_v1_rr1_sum.flac"
+ },
+ {
+  "id": "cla",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav",
+  "bytes": 2142808,
+  "hash": "9188e6eb2204ec227bac95cf254b9ce20e5d9d58",
+  "file": "cla/DCClar_susLong_F4_v2_rr1_sum.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+  "bytes": 2117124,
+  "hash": "1e8972d4e28dbf8b48e348b93c7862f29b0edfab",
+  "file": "flt/LDFlute_susvib_A3_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+  "bytes": 1942296,
+  "hash": "1202232193c565a79618a1696913714e9fe1ad20",
+  "file": "flt/LDFlute_susvib_A4_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav",
+  "bytes": 1457676,
+  "hash": "1114c8bf25896d3ee2f7d257c5d81e426fef2cc5",
+  "file": "flt/LDFlute_susvib_A5_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+  "bytes": 2088144,
+  "hash": "50220315ef8ca85e92b8809f6c0e15a0c4954cce",
+  "file": "flt/LDFlute_susvib_C3_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+  "bytes": 2009832,
+  "hash": "7be22f8b86e5dc405a10f51dd71d44712d23c9aa",
+  "file": "flt/LDFlute_susvib_C4_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_2.wav",
+  "bytes": 2140530,
+  "hash": "18bfcccf848cfb4d8d10a005174408ef66fb1cae",
+  "file": "flt/LDFlute_susvib_C4_v1_2.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+  "bytes": 1930938,
+  "hash": "5dc3e06072700651fe1844aafd304633692c6e97",
+  "file": "flt/LDFlute_susvib_C5_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+  "bytes": 1260120,
+  "hash": "f98e1ff1bc4d3dd23cb689de548e13bbfd48ebbb",
+  "file": "flt/LDFlute_susvib_C6_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+  "bytes": 2802054,
+  "hash": "ee1008bf0f9dde16d2c584b0cca67fc79889d298",
+  "file": "flt/LDFlute_susvib_E3_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+  "bytes": 2144718,
+  "hash": "19c052eab97d1e823fd7d8344c05d94dc7dd4733",
+  "file": "flt/LDFlute_susvib_E4_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_2.wav",
+  "bytes": 1828944,
+  "hash": "5df7941f73d2de88cfe8890d52031b4e3fa2b8b4",
+  "file": "flt/LDFlute_susvib_E4_v1_2.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+  "bytes": 1586118,
+  "hash": "14e407aa2cfd07b98585ebf7963d3c30be6f85dc",
+  "file": "flt/LDFlute_susvib_E5_v1_1.flac"
+ },
+ {
+  "id": "flt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_2.wav",
+  "bytes": 1858836,
+  "hash": "45c715c6e1ca72e4535b9723a030024fea16f40a",
+  "file": "flt/LDFlute_susvib_E5_v1_2.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr1_sum.wav",
+  "bytes": 99496,
+  "hash": "8e204e51e6821182479ee9da0524bbd9de881a56",
+  "file": "clt/DCClar_stac_A#2_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#2_v1_rr2_sum.wav",
+  "bytes": 98508,
+  "hash": "a12e429978d2e905397463952834ddbd0ff438d6",
+  "file": "clt/DCClar_stac_A#2_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#2_v2_rr1_sum.wav",
+  "bytes": 103516,
+  "hash": "ad969a7692cc00d47902b2544c77fed82dbd2c6f",
+  "file": "clt/DCClar_stac_A#2_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#2_v2_rr2_sum.wav",
+  "bytes": 110812,
+  "hash": "e198a7d79c06106ffae1366698852d47ea4ff01e",
+  "file": "clt/DCClar_stac_A#2_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr1_sum.wav",
+  "bytes": 89440,
+  "hash": "1d64739ac14897f9bed78f0f817641e37446aec0",
+  "file": "clt/DCClar_stac_A#3_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#3_v1_rr2_sum.wav",
+  "bytes": 101440,
+  "hash": "2dc1266c7b8facbebbca7b2d493e3deb9039a2d4",
+  "file": "clt/DCClar_stac_A#3_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#3_v2_rr1_sum.wav",
+  "bytes": 115828,
+  "hash": "3b76ffe7306ee10cec51da68441dc68aed73d4b4",
+  "file": "clt/DCClar_stac_A#3_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#3_v2_rr2_sum.wav",
+  "bytes": 93840,
+  "hash": "ae7537ac099fc27d001dee335517862c2ac9316b",
+  "file": "clt/DCClar_stac_A#3_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#4_v1_rr1_sum.wav",
+  "bytes": 105220,
+  "hash": "6d3ef3420e297cc1fae9fd77dac5b7a9957ea5fb",
+  "file": "clt/DCClar_stac_A#4_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#4_v1_rr2_sum.wav",
+  "bytes": 108592,
+  "hash": "855c14d97061ea9ba87c46b991344d22cde6b240",
+  "file": "clt/DCClar_stac_A#4_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#4_v2_rr1_sum.wav",
+  "bytes": 113488,
+  "hash": "e16969d2bcb5432ba1ed0ce542d513c8cbe0a113",
+  "file": "clt/DCClar_stac_A#4_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_A#4_v2_rr2_sum.wav",
+  "bytes": 109304,
+  "hash": "b6fb39c7e60971de354f6f40bf0fd7c96ed5d2dd",
+  "file": "clt/DCClar_stac_A#4_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D2_v1_rr1_sum.wav",
+  "bytes": 93372,
+  "hash": "207f69ca8003c63b41328aef948ba1201964ac6d",
+  "file": "clt/DCClar_stac_D2_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D2_v1_rr2_sum.wav",
+  "bytes": 94044,
+  "hash": "e8d1ada067a73c481c4c81ee1cac685a75c98fb9",
+  "file": "clt/DCClar_stac_D2_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D2_v2_rr1_sum.wav",
+  "bytes": 101608,
+  "hash": "7580349cc2aab832adfef800be622165f56fc05e",
+  "file": "clt/DCClar_stac_D2_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D2_v2_rr2_sum.wav",
+  "bytes": 97340,
+  "hash": "e27783e5b349e7da016fcb90df289bc5b6ee3303",
+  "file": "clt/DCClar_stac_D2_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr1_sum.wav",
+  "bytes": 92400,
+  "hash": "d42f438f95cfaf1aff4752f1845da355593350b5",
+  "file": "clt/DCClar_stac_D3_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D3_v1_rr2_sum.wav",
+  "bytes": 94472,
+  "hash": "51b1dda28be2e94b4bcad4c4e42b7a383079116c",
+  "file": "clt/DCClar_stac_D3_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr1_sum.wav",
+  "bytes": 101040,
+  "hash": "39dd33d152d2ee22c2b21a7d927d4dd0ca2159f9",
+  "file": "clt/DCClar_stac_D3_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D3_v2_rr2_sum.wav",
+  "bytes": 101680,
+  "hash": "427b15b5095b5bfc8995a66a623fc6b51c4424fb",
+  "file": "clt/DCClar_stac_D3_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr1_sum.wav",
+  "bytes": 122248,
+  "hash": "09a335aec0aa6104edcf63685cd43dc31a19486e",
+  "file": "clt/DCClar_stac_D4_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D4_v1_rr2_sum.wav",
+  "bytes": 119296,
+  "hash": "fd49da708dd7266384b2b241dd307f37e87c0d20",
+  "file": "clt/DCClar_stac_D4_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr1_sum.wav",
+  "bytes": 116956,
+  "hash": "15cae66a6eeaa570819a580f1673d52af9518929",
+  "file": "clt/DCClar_stac_D4_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D4_v2_rr2_sum.wav",
+  "bytes": 110680,
+  "hash": "b5405eaa3fb5297518f0e08a4b295fd9f09164f5",
+  "file": "clt/DCClar_stac_D4_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D5_v2_rr1_sum.wav",
+  "bytes": 101480,
+  "hash": "645dd468534f708adf69efe4d8058a41b10e17d2",
+  "file": "clt/DCClar_stac_D5_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_D5_v2_rr2_sum.wav",
+  "bytes": 105860,
+  "hash": "d1792cea3ff99c3359c7c22395d47493aaceffa0",
+  "file": "clt/DCClar_stac_D5_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F2_v1_rr1_sum.wav",
+  "bytes": 81372,
+  "hash": "b8d72deac510901f6742275b17e419a8dde4f9bd",
+  "file": "clt/DCClar_stac_F2_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F2_v1_rr2_sum.wav",
+  "bytes": 79300,
+  "hash": "0c27dc18e339f775b4a389906efb251914c968bd",
+  "file": "clt/DCClar_stac_F2_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F2_v2_rr1_sum.wav",
+  "bytes": 91188,
+  "hash": "754fb641bfa15a3cf411cc3f55231ad613236b74",
+  "file": "clt/DCClar_stac_F2_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F2_v2_rr2_sum.wav",
+  "bytes": 86608,
+  "hash": "9788b1a080a45c1c48e3ad41d25a2d9bc6d6f723",
+  "file": "clt/DCClar_stac_F2_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr1_sum.wav",
+  "bytes": 94108,
+  "hash": "e6b1eda50209e95c2a41f465c64f55e3b59eef2a",
+  "file": "clt/DCClar_stac_F3_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F3_v1_rr2_sum.wav",
+  "bytes": 93172,
+  "hash": "c78f0754b80a9cc67423d7f26545443af140e191",
+  "file": "clt/DCClar_stac_F3_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr1_sum.wav",
+  "bytes": 98364,
+  "hash": "41c5423b1db6d061c6066c695c7f2dd93eecc400",
+  "file": "clt/DCClar_stac_F3_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F3_v2_rr2_sum.wav",
+  "bytes": 98020,
+  "hash": "c9d9aa09ab452ceb008a466f722dcea873d49c35",
+  "file": "clt/DCClar_stac_F3_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F4_v1_rr1_sum.wav",
+  "bytes": 123916,
+  "hash": "5f477c9dfb1ba405665538cf38a2455b239dd0ee",
+  "file": "clt/DCClar_stac_F4_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F4_v1_rr2_sum.wav",
+  "bytes": 114456,
+  "hash": "efa30e04d81508399459e2bab9dae406a4f0f4d1",
+  "file": "clt/DCClar_stac_F4_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F4_v2_rr1_sum.wav",
+  "bytes": 105552,
+  "hash": "495948a7a2bd8cfee15d6679a54e299d8b7845a5",
+  "file": "clt/DCClar_stac_F4_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F4_v2_rr2_sum.wav",
+  "bytes": 117176,
+  "hash": "90d355caaa581690746cadba02f5d0b6e0d9c66b",
+  "file": "clt/DCClar_stac_F4_v2_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F5_v1_rr1_sum.wav",
+  "bytes": 99084,
+  "hash": "8d84c59441195fd793ccf8c3be08ef76241e81ea",
+  "file": "clt/DCClar_stac_F5_v1_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F5_v1_rr2_sum.wav",
+  "bytes": 110972,
+  "hash": "4c1f0bc71cb7222091c90087872a686b6ad507ab",
+  "file": "clt/DCClar_stac_F5_v1_rr2_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F5_v2_rr1_sum.wav",
+  "bytes": 100148,
+  "hash": "5906891ce346b6134f3377aef9734bbd28215f0b",
+  "file": "clt/DCClar_stac_F5_v2_rr1_sum.flac"
+ },
+ {
+  "id": "clt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Clarinet/stac/DCClar_stac_F5_v2_rr2_sum.wav",
+  "bytes": 145576,
+  "hash": "a8f4c6c3897786e81b7bc531939814f35655f81a",
+  "file": "clt/DCClar_stac_F5_v2_rr2_sum.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr1.wav",
+  "bytes": 169494,
+  "hash": "2a0f3517af9d4836f1574514f6aa94c2e9af2587",
+  "file": "fls/LDFlute_stac_A3_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr2.wav",
+  "bytes": 274506,
+  "hash": "8773c79e9469125ac23c82652314cf136957d709",
+  "file": "fls/LDFlute_stac_A3_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr1.wav",
+  "bytes": 206022,
+  "hash": "407b5658d6f53afc6cc4bee0ba6d8227cef2d547",
+  "file": "fls/LDFlute_stac_A3_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr2.wav",
+  "bytes": 188274,
+  "hash": "7811d912a561d82476b05ccf12357b09718c17cc",
+  "file": "fls/LDFlute_stac_A3_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr1.wav",
+  "bytes": 208560,
+  "hash": "dc9bc75e007375269560cff1c5d655bb6dad8025",
+  "file": "fls/LDFlute_stac_A4_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr2.wav",
+  "bytes": 193008,
+  "hash": "b435c8c507f7552cf1918867ed76f1e565c22878",
+  "file": "fls/LDFlute_stac_A4_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr1.wav",
+  "bytes": 200514,
+  "hash": "157ada54c6bcf37349297082a8f5ccb25aeaf15f",
+  "file": "fls/LDFlute_stac_A4_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr2.wav",
+  "bytes": 189954,
+  "hash": "4bba068a8af95507335db23039f76c5020870076",
+  "file": "fls/LDFlute_stac_A4_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr1.wav",
+  "bytes": 204132,
+  "hash": "83f13ab29896ddf57e1815b1d1096a8382009312",
+  "file": "fls/LDFlute_stac_A5_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr2.wav",
+  "bytes": 336732,
+  "hash": "d563733ab363be8c350cada4f14e622f0e92a450",
+  "file": "fls/LDFlute_stac_A5_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr1.wav",
+  "bytes": 228906,
+  "hash": "77e478a0cd26e6c95f65abba86a4b596f5ef3afb",
+  "file": "fls/LDFlute_stac_A5_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr2.wav",
+  "bytes": 210618,
+  "hash": "5f60918a36e5e7ffdd1c15bb96b175f375207843",
+  "file": "fls/LDFlute_stac_A5_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr1.wav",
+  "bytes": 209538,
+  "hash": "cc11ab21c37ceee6267a791a9358d5ac9860362a",
+  "file": "fls/LDFlute_stac_C4_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr2.wav",
+  "bytes": 179586,
+  "hash": "1a973d51468fd947bef76659027f23cb158d98cb",
+  "file": "fls/LDFlute_stac_C4_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr1.wav",
+  "bytes": 159558,
+  "hash": "77cda69826c9ca4cd3e2b9512676b88ee12cc6ec",
+  "file": "fls/LDFlute_stac_C4_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr2.wav",
+  "bytes": 164928,
+  "hash": "6c825fb1110cc9bce3d86c9950f098c07faf84f5",
+  "file": "fls/LDFlute_stac_C4_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr1.wav",
+  "bytes": 222498,
+  "hash": "2ce4efec9fbd90f4c4c10c62e02e75642ff94afc",
+  "file": "fls/LDFlute_stac_C4_v4_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr2.wav",
+  "bytes": 240540,
+  "hash": "c8af86c554c183b4ee9af8354a32c7405edf2a03",
+  "file": "fls/LDFlute_stac_C4_v4_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr1.wav",
+  "bytes": 163326,
+  "hash": "2ad0bdf7c8f63a27ceba44e55a66f678aec5ac66",
+  "file": "fls/LDFlute_stac_C5_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr2.wav",
+  "bytes": 193542,
+  "hash": "08a4d87be820f096522e2e7cdd98d15728b97972",
+  "file": "fls/LDFlute_stac_C5_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr1.wav",
+  "bytes": 176460,
+  "hash": "8da3b215649aacc8e0590080987034bddbcaac16",
+  "file": "fls/LDFlute_stac_C5_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr2.wav",
+  "bytes": 183138,
+  "hash": "0316fbb6ccd256ec3608a19960088e12d42509ad",
+  "file": "fls/LDFlute_stac_C5_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr1.wav",
+  "bytes": 211494,
+  "hash": "5f25219f618d81218fc21ffa0aa6984c4ae792d5",
+  "file": "fls/LDFlute_stac_C6_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr2.wav",
+  "bytes": 204558,
+  "hash": "3e85d1ce95de1e6a44d61278393cf2becaef2dff",
+  "file": "fls/LDFlute_stac_C6_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr1.wav",
+  "bytes": 230808,
+  "hash": "da1e5de1f88dc57eb5132bc45c891324386498f3",
+  "file": "fls/LDFlute_stac_C6_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr2.wav",
+  "bytes": 224082,
+  "hash": "d2a1a315f83727b56cf8a3ae4e7252ce0785788f",
+  "file": "fls/LDFlute_stac_C6_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr1.wav",
+  "bytes": 180558,
+  "hash": "5889259f046de2eb164eab673df185fa0c3ac57c",
+  "file": "fls/LDFlute_stac_E4_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr2.wav",
+  "bytes": 176736,
+  "hash": "708bd49a52938f62eff5f283b9bac864f47931b0",
+  "file": "fls/LDFlute_stac_E4_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr1.wav",
+  "bytes": 252444,
+  "hash": "dba5a5b646d5229dab45ba98f947459e08aae9f8",
+  "file": "fls/LDFlute_stac_E4_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr2.wav",
+  "bytes": 247578,
+  "hash": "e2360dcb699e7ad82cc2e5a2e11bc273b5a6c82a",
+  "file": "fls/LDFlute_stac_E4_v2_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr1.wav",
+  "bytes": 208020,
+  "hash": "f2b06b1570e41b20609cdc92d03796de1038a749",
+  "file": "fls/LDFlute_stac_E5_v1_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr2.wav",
+  "bytes": 287886,
+  "hash": "a8df869a4c18de9c0c4d67ace8a567c56146c7bc",
+  "file": "fls/LDFlute_stac_E5_v1_rr2.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr1.wav",
+  "bytes": 231450,
+  "hash": "ab73651d5fdd1ab9a807f1087ef2403c8d54d6b2",
+  "file": "fls/LDFlute_stac_E5_v2_rr1.flac"
+ },
+ {
+  "id": "fls",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr2.wav",
+  "bytes": 199128,
+  "hash": "4f817cd09481652addcc9b97b7851a61d3069f8e",
+  "file": "fls/LDFlute_stac_E5_v2_rr2.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+  "bytes": 2336738,
+  "hash": "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+  "file": "cello/susvib_A2_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+  "bytes": 3082676,
+  "hash": "ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce",
+  "file": "cello/susvib_A2_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+  "bytes": 2372492,
+  "hash": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+  "file": "cello/susvib_B1_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_B1_v3_1.wav",
+  "bytes": 3372962,
+  "hash": "56c81412c60a2b04b8556dfa26a7e0127357c5cb",
+  "file": "cello/susvib_B1_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_B3_v1_1.wav",
+  "bytes": 1690082,
+  "hash": "16d846690d7c4d385f3cfc8f1fe25873d6bd5b01",
+  "file": "cello/susvib_B3_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_B3_v3_1.wav",
+  "bytes": 2865086,
+  "hash": "3b1685e657db57bd71c979da8c2d9d35d2d0d197",
+  "file": "cello/susvib_B3_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+  "bytes": 2347376,
+  "hash": "ff87d1ae488d87189f33a0d18550d3bcde012f3d",
+  "file": "cello/susvib_C1_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_C1_v3_1.wav",
+  "bytes": 3335948,
+  "hash": "d3820a6d57daf9a202a000bff0fa082a3f77acf6",
+  "file": "cello/susvib_C1_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+  "bytes": 2444174,
+  "hash": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+  "file": "cello/susvib_C3_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_C3_v3_1.wav",
+  "bytes": 3019394,
+  "hash": "a192845091cb8e669c72d3ff4a88eb1c5968e626",
+  "file": "cello/susvib_C3_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+  "bytes": 2550956,
+  "hash": "8076f809d4f6a8057f3835e12d22751a25e39252",
+  "file": "cello/susvib_D2_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+  "bytes": 3291368,
+  "hash": "fdb46242bb68876ad275b9b8ed10c4b8508b9292",
+  "file": "cello/susvib_D2_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_D4_v1_1.wav",
+  "bytes": 2153228,
+  "hash": "e1125afc13def9b43e4612cdcebd11b99fce20cc",
+  "file": "cello/susvib_D4_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_D4_v3_1.wav",
+  "bytes": 2801210,
+  "hash": "9189549dab9d3e0928fc7e42f94c04d66d28c52b",
+  "file": "cello/susvib_D4_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+  "bytes": 2468348,
+  "hash": "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+  "file": "cello/susvib_E1_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_E1_v1_2.wav",
+  "bytes": 2439512,
+  "hash": "d5756d400ce67b25c332e04061dd9f32dc89d283",
+  "file": "cello/susvib_E1_v1_2.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_E1_v3_1.wav",
+  "bytes": 3080426,
+  "hash": "666f0d1ba1a76133c12c9859222c1c7094b613cf",
+  "file": "cello/susvib_E1_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+  "bytes": 2456672,
+  "hash": "63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf",
+  "file": "cello/susvib_E3_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_E3_v3_1.wav",
+  "bytes": 3278270,
+  "hash": "7711cb67795d692b0d732eb8fd234c41d5980f42",
+  "file": "cello/susvib_E3_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+  "bytes": 2186012,
+  "hash": "78f52c49ddc8a357657d92b05cd89f15beb6c717",
+  "file": "cello/susvib_F2_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_F2_v3_1.wav",
+  "bytes": 3062696,
+  "hash": "a384e84a342ab9be12ca55b92c845a3c351b75bf",
+  "file": "cello/susvib_F2_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+  "bytes": 1922948,
+  "hash": "7f39cccecb392eaa0ff4c94e3607dc2294458a30",
+  "file": "cello/susvib_F4_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_F4_v3_1.wav",
+  "bytes": 2726342,
+  "hash": "074f12a91124e13ea0e4fb34d9ecbe7279ec0806",
+  "file": "cello/susvib_F4_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+  "bytes": 2161700,
+  "hash": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+  "file": "cello/susvib_G1_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_G1_v3_1.wav",
+  "bytes": 3370496,
+  "hash": "35971538059e18b8f38cdc556630967777a0a0d5",
+  "file": "cello/susvib_G1_v3_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+  "bytes": 2431598,
+  "hash": "7880157fbb8e57fb0b7a694b8569701bc0d942ea",
+  "file": "cello/susvib_G3_v1_1.flac"
+ },
+ {
+  "id": "cello",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/susvib/susvib_G3_v3_1.wav",
+  "bytes": 3335768,
+  "hash": "732d0c80596fdfc593f55b5a24f65c07cd3191cd",
+  "file": "cello/susvib_G3_v3_1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav",
+  "bytes": 1979216,
+  "hash": "b86c2e7000da2a80466196acca2ddbdf6cf83fe8",
+  "file": "vl/VlnEns_susVib_A2_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav",
+  "bytes": 2231504,
+  "hash": "5960b46c4678a146834594031d0bba1048855102",
+  "file": "vl/VlnEns_susVib_A2_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+  "bytes": 1890316,
+  "hash": "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+  "file": "vl/VlnEns_susVib_A3_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+  "bytes": 1671704,
+  "hash": "401653718e521b65712da594a53d22184f4a207a",
+  "file": "vl/VlnEns_susVib_A3_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav",
+  "bytes": 2314360,
+  "hash": "c2bdf89eed02c0e7fbb11b52799ac62276787ff8",
+  "file": "vl/VlnEns_susVib_B2_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav",
+  "bytes": 2373380,
+  "hash": "4f54ea9180f4c11ec3d0e92f556003be59cb0f0c",
+  "file": "vl/VlnEns_susVib_B2_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav",
+  "bytes": 2056964,
+  "hash": "8e22cb66ba5bccb4df68decf98139b3008733e8a",
+  "file": "vl/VlnEns_susVib_B4_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav",
+  "bytes": 1923744,
+  "hash": "598c11bd6fb25e33c599836428e03336ad5a5031",
+  "file": "vl/VlnEns_susVib_B4_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+  "bytes": 2063320,
+  "hash": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+  "file": "vl/VlnEns_susVib_C4_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+  "bytes": 2017512,
+  "hash": "1c8e05059b270f870342a03e19b93882d6dd1e1b",
+  "file": "vl/VlnEns_susVib_C4_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+  "bytes": 2061808,
+  "hash": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+  "file": "vl/VlnEns_susVib_D3_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav",
+  "bytes": 2457908,
+  "hash": "31143ae1a31ddd57baa38b3e79a4415b108a0007",
+  "file": "vl/VlnEns_susVib_D3_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+  "bytes": 2116352,
+  "hash": "fa455a7f8fe8c5c00b36c8e131bbc340204ae1c8",
+  "file": "vl/VlnEns_susVib_D5_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+  "bytes": 1976276,
+  "hash": "804a72a49c07eed754e377b354f8e54a4805476d",
+  "file": "vl/VlnEns_susVib_D5_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+  "bytes": 2315540,
+  "hash": "838b43d3c9e763898817869d411ab26463b7464f",
+  "file": "vl/VlnEns_susVib_E4_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+  "bytes": 1702620,
+  "hash": "2c33cc296b9b3654fd08fc9e9887042eabee738d",
+  "file": "vl/VlnEns_susVib_E4_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+  "bytes": 1585612,
+  "hash": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+  "file": "vl/VlnEns_susVib_F#3_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav",
+  "bytes": 1720800,
+  "hash": "33a19df9d89a5dbb174b9f72e6ae79a07327b2b6",
+  "file": "vl/VlnEns_susVib_F#3_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav",
+  "bytes": 2341712,
+  "hash": "e2de84e8b912dbfb8df3efe7b8ee241e2bcfa027",
+  "file": "vl/VlnEns_susVib_G2_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav",
+  "bytes": 2681324,
+  "hash": "b7693eb5c9d104fc01e130ee2552dac546ee85f7",
+  "file": "vl/VlnEns_susVib_G2_v2.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+  "bytes": 2330236,
+  "hash": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+  "file": "vl/VlnEns_susVib_G4_v1.flac"
+ },
+ {
+  "id": "vl",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+  "bytes": 2150136,
+  "hash": "c36674326c6d0b6ae8bf5d20b52b6ddd005719bb",
+  "file": "vl/VlnEns_susVib_G4_v2.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_A2_mf.wav",
+  "bytes": 2007670,
+  "hash": "265383d75cb23b2882ca297e6c50908e3ec8247a",
+  "file": "hpn/KSHarp_A2_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_A4_mf.wav",
+  "bytes": 2143618,
+  "hash": "acbece38a84e886cb5516e0f29d6ff5d38900fe1",
+  "file": "hpn/KSHarp_A4_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_A6_mf.wav",
+  "bytes": 636870,
+  "hash": "9fc9959804954e24e6837c426d702031fd2a3b7f",
+  "file": "hpn/KSHarp_A6_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_B1_mf.wav",
+  "bytes": 2284022,
+  "hash": "bb26292fd8b4d4d7f95703c69667c8f2234eebc8",
+  "file": "hpn/KSHarp_B1_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_B3_mf.wav",
+  "bytes": 1981130,
+  "hash": "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b",
+  "file": "hpn/KSHarp_B3_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_B5_mf.wav",
+  "bytes": 779058,
+  "hash": "2d2689e8ca023cd685ed5a29161f3d641f109da9",
+  "file": "hpn/KSHarp_B5_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_B6_mf.wav",
+  "bytes": 483966,
+  "hash": "d350ad472b663c9c239802f10228cd0073cf698d",
+  "file": "hpn/KSHarp_B6_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_C3_mf.wav",
+  "bytes": 1586172,
+  "hash": "20e91e167e86132bb16601f682c90444779d8a23",
+  "file": "hpn/KSHarp_C3_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_C5_mf.wav",
+  "bytes": 1237142,
+  "hash": "748b4b1366616972c2a22e81fc48a86178801c45",
+  "file": "hpn/KSHarp_C5_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_D2_mf.wav",
+  "bytes": 1741118,
+  "hash": "2a9d5a18ceb32459a29995a4e68e06c8f78dff5d",
+  "file": "hpn/KSHarp_D2_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_D4_mf.wav",
+  "bytes": 1921690,
+  "hash": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+  "file": "hpn/KSHarp_D4_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_D6_mf.wav",
+  "bytes": 687750,
+  "hash": "f66e88f651740695e4971c3197e6a1d61d6380c1",
+  "file": "hpn/KSHarp_D6_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_E1_f.wav",
+  "bytes": 4001190,
+  "hash": "483714bd64ecf4947fe70d0ae0da6f2292c958f2",
+  "file": "hpn/KSHarp_E1_f.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_E3_mf.wav",
+  "bytes": 2461138,
+  "hash": "5c6c7410ae0ff7800214931f9db9a7f52db5987e",
+  "file": "hpn/KSHarp_E3_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_E5_mf.wav",
+  "bytes": 1171586,
+  "hash": "20675907d698db011d0c8bc72cf9af4e7a1ac971",
+  "file": "hpn/KSHarp_E5_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_F2_mf.wav",
+  "bytes": 3086590,
+  "hash": "03c3ce65453dc79a0b36805126b57574ff7dc654",
+  "file": "hpn/KSHarp_F2_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_F4_mf.wav",
+  "bytes": 1913498,
+  "hash": "a1966639b165b623ac533270d616814cbc5389ef",
+  "file": "hpn/KSHarp_F4_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_F6_mf.wav",
+  "bytes": 413126,
+  "hash": "5d80932f790a28c088fab5dc2727c01ef2a130fc",
+  "file": "hpn/KSHarp_F6_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_G1_mp.wav",
+  "bytes": 1189890,
+  "hash": "b7935d0f8828a40be189f960960d4cb8d3235328",
+  "file": "hpn/KSHarp_G1_mp.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_G3_mf.wav",
+  "bytes": 1806874,
+  "hash": "a2f7fcc2bce81d039d9c0c529a94159f589f36e1",
+  "file": "hpn/KSHarp_G3_mf.flac"
+ },
+ {
+  "id": "hpn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Harp/KSHarp_G5_mf.wav",
+  "bytes": 1049778,
+  "hash": "8e3593345c95368ae9d74591c1046d21de6a8e60",
+  "file": "hpn/KSHarp_G5_mf.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+  "bytes": 2672192,
+  "hash": "d358aadfb3bb1e0f28ab742d96f5418dc750057b",
+  "file": "hrn/MOHorn_sus_A2_v1_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav",
+  "bytes": 2542000,
+  "hash": "5ea35c7b0bf50d85195ba726380e611817f4ba9a",
+  "file": "hrn/MOHorn_sus_A2_v2_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav",
+  "bytes": 1305440,
+  "hash": "d4088d29905d60944c524d443f66c55035301e47",
+  "file": "hrn/MOHorn_sus_A2_v3_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+  "bytes": 2519448,
+  "hash": "e53d2d03f0902c9f3a6add7c6bf51122bcc7d573",
+  "file": "hrn/MOHorn_sus_C3_v1_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+  "bytes": 2240888,
+  "hash": "9f89dc248404a1a1e0240035ac5fa55c89e9c9cd",
+  "file": "hrn/MOHorn_sus_C3_v2_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+  "bytes": 2114316,
+  "hash": "69e3187ccc4d4338931d412a9f50978ca576db5c",
+  "file": "hrn/MOHorn_sus_C3_v3_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_C3_v4_1.wav",
+  "bytes": 1761688,
+  "hash": "98bc7d3d4709c8d7a240a1f39c615bef3af7e5b0",
+  "file": "hrn/MOHorn_sus_C3_v4_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav",
+  "bytes": 2500360,
+  "hash": "e63cadc76d2b3e56ee26ad558e52fd633cc8c4b1",
+  "file": "hrn/MOHorn_sus_D2_v1_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav",
+  "bytes": 2583372,
+  "hash": "665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0",
+  "file": "hrn/MOHorn_sus_D2_v2_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav",
+  "bytes": 1746204,
+  "hash": "aec5cfdb8e2532338f69f6726c77c1d8e5044f0d",
+  "file": "hrn/MOHorn_sus_D2_v3_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav",
+  "bytes": 1166236,
+  "hash": "e61e2d828400580fd267e5af934eee65e62d21b7",
+  "file": "hrn/MOHorn_sus_D2_v4_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav",
+  "bytes": 1445100,
+  "hash": "0d13acd769ecdfc234c416fe859a4eda9aac2f22",
+  "file": "hrn/MOHorn_sus_D4_v1_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav",
+  "bytes": 2163124,
+  "hash": "90c68f7833a7aa2325dea7159aad8af4c9b13a76",
+  "file": "hrn/MOHorn_sus_F2_v1_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav",
+  "bytes": 2558276,
+  "hash": "37655b24ac23b96a47a6bb75c091bedef6913632",
+  "file": "hrn/MOHorn_sus_F2_v2_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav",
+  "bytes": 1692688,
+  "hash": "af9345753c5b31083a3e344dd7bbf6c978de59c3",
+  "file": "hrn/MOHorn_sus_F2_v3_1.flac"
+ },
+ {
+  "id": "hrn",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav",
+  "bytes": 1477536,
+  "hash": "3061198e82995900230e9ddde1138a076d8dca9f",
+  "file": "hrn/MOHorn_sus_F4_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+  "bytes": 2491352,
+  "hash": "a57d0e5e328257ef14a3dd09b1debea045671527",
+  "file": "va/ViolaEns_susvib_A3_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v2_1.wav",
+  "bytes": 2861282,
+  "hash": "b479361fe3bed076db011092b8d48bca54daf83f",
+  "file": "va/ViolaEns_susvib_A3_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+  "bytes": 2861510,
+  "hash": "86e2428bca77c49d795e5e3d5be7dd9b022fce65",
+  "file": "va/ViolaEns_susvib_B2_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v2_1.wav",
+  "bytes": 3268364,
+  "hash": "0f7bee6ccadc6e25a101cbd7be1c27ac6e896ea4",
+  "file": "va/ViolaEns_susvib_B2_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_B4_v1_1.wav",
+  "bytes": 2203118,
+  "hash": "66520dad5b544b8e93c48e0f3aa941b3e85bc633",
+  "file": "va/ViolaEns_susvib_B4_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_B4_v2_1.wav",
+  "bytes": 2893766,
+  "hash": "818ac60340e41f1287024c738d43c5bf3cf7dc9d",
+  "file": "va/ViolaEns_susvib_B4_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+  "bytes": 2642360,
+  "hash": "b1cfb66c1ab03bdb9adac7e347b427bc61524b94",
+  "file": "va/ViolaEns_susvib_C2_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_C2_v2_1.wav",
+  "bytes": 3318188,
+  "hash": "7851268d881b226650cba4ef1d4e9578ae212099",
+  "file": "va/ViolaEns_susvib_C2_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav",
+  "bytes": 2289656,
+  "hash": "a88aa6006bbc4ad1b25e4f08eb2d8ac974a7097f",
+  "file": "va/ViolaEns_susvib_C4_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_C4_v2_1.wav",
+  "bytes": 2954936,
+  "hash": "4561f010d9b6de44b121246731042d1879d38ab7",
+  "file": "va/ViolaEns_susvib_C4_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_D2_v1_1.wav",
+  "bytes": 2359898,
+  "hash": "d508161e1c7a255d291f1d32f9605a9c215357aa",
+  "file": "va/ViolaEns_susvib_D2_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_D2_v2_1.wav",
+  "bytes": 3049772,
+  "hash": "bf8a94de83b7d96375bef7c94e07d616f43f9c14",
+  "file": "va/ViolaEns_susvib_D2_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+  "bytes": 2789648,
+  "hash": "9a3a65b93d871964a666d6a86deec4d29425d828",
+  "file": "va/ViolaEns_susvib_D3_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v2_1.wav",
+  "bytes": 3596756,
+  "hash": "2f6d74aa54f4f23889de311ff85d9f704fb600b9",
+  "file": "va/ViolaEns_susvib_D3_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav",
+  "bytes": 2087798,
+  "hash": "57d1de0867673e6861f318c01ed3358ffbff2996",
+  "file": "va/ViolaEns_susvib_D5_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_D5_v2_1.wav",
+  "bytes": 2638244,
+  "hash": "05a181827b7f6b3f339a92fa8eaf648f352651a5",
+  "file": "va/ViolaEns_susvib_D5_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+  "bytes": 2520044,
+  "hash": "6401156b3518b6f39e95fdaefc74cc814d6aceb2",
+  "file": "va/ViolaEns_susvib_E2_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_E2_v2_1.wav",
+  "bytes": 3027656,
+  "hash": "764698fba8db1da82ecc6b5ec54fe61c0036e4f2",
+  "file": "va/ViolaEns_susvib_E2_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_E4_v1_1.wav",
+  "bytes": 2044358,
+  "hash": "c97e8f4eeffe3fd94afeb8a3d32099105ab270d2",
+  "file": "va/ViolaEns_susvib_E4_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_E4_v2_1.wav",
+  "bytes": 2559086,
+  "hash": "c0e669461ba50854dd80e68767604a6f57471cc2",
+  "file": "va/ViolaEns_susvib_E4_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+  "bytes": 2487818,
+  "hash": "f9e0fa27802046cf9ed1e6b5625b6a815b3c09e8",
+  "file": "va/ViolaEns_susvib_F3_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v2_1.wav",
+  "bytes": 3471944,
+  "hash": "e6b387021b4b98c926d737b2d451037aad087d0e",
+  "file": "va/ViolaEns_susvib_F3_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+  "bytes": 2001644,
+  "hash": "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+  "file": "va/ViolaEns_susvib_G2_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v2_1.wav",
+  "bytes": 3637364,
+  "hash": "e8b4cc651229723bc4dcb781d715d6b995b5589d",
+  "file": "va/ViolaEns_susvib_G2_v2_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_G4_v1_1.wav",
+  "bytes": 2542586,
+  "hash": "2f34fb8b8826e09cf0427d1710b650a5c3dd3010",
+  "file": "va/ViolaEns_susvib_G4_v1_1.flac"
+ },
+ {
+  "id": "va",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/susvib/ViolaEns_susvib_G4_v2_1.wav",
+  "bytes": 3103628,
+  "hash": "54255fd83b3bf242022e61ff6d9fe518401dc537",
+  "file": "va/ViolaEns_susvib_G4_v2_1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v1_rr1.wav",
+  "bytes": 1861432,
+  "hash": "7cf00f069ec3bcd2168ab3bf323528ccad07444c",
+  "file": "db/BKCtbss_SusNV_A#0_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A#0_v3_rr1.wav",
+  "bytes": 1786876,
+  "hash": "938d98f61c6df3573658c7b1ebfaddc3643b29ee",
+  "file": "db/BKCtbss_SusNV_A#0_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A1_v1_rr1.wav",
+  "bytes": 1249496,
+  "hash": "1bffe0476c289a25c3404d023a37e26d473dee48",
+  "file": "db/BKCtbss_SusNV_A1_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_A1_v3_rr1.wav",
+  "bytes": 2383056,
+  "hash": "1931bca16de18f5a7f4f3d36334b8d49bbfd935f",
+  "file": "db/BKCtbss_SusNV_A1_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_B2_v1_rr1.wav",
+  "bytes": 1596108,
+  "hash": "1fa75f0eabf6637e3b64eedc7bcbda664b7bd5c9",
+  "file": "db/BKCtbss_SusNV_B2_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_B2_v3_rr1.wav",
+  "bytes": 1375120,
+  "hash": "ffc3f8d81a8d551a7caa650d75b7ff45b27870c6",
+  "file": "db/BKCtbss_SusNV_B2_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C#2_v1_rr1.wav",
+  "bytes": 1162724,
+  "hash": "6c81a4f26d83527e775f705a8888cde24224e75e",
+  "file": "db/BKCtbss_SusNV_C#2_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C#2_v3_rr1.wav",
+  "bytes": 1752396,
+  "hash": "2e6da6b6e76e5eb396bf7203f847413f344202cf",
+  "file": "db/BKCtbss_SusNV_C#2_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav",
+  "bytes": 1458252,
+  "hash": "e8b4cd7952603319926b7ad8d1ac363c07f61a67",
+  "file": "db/BKCtbss_SusNV_C1_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v3_rr1.wav",
+  "bytes": 1843084,
+  "hash": "b682eeea5db633ff03765d15add584871a421092",
+  "file": "db/BKCtbss_SusNV_C1_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v1_rr1.wav",
+  "bytes": 2548840,
+  "hash": "efc144474b11569f4c40c48b3b112d068d038274",
+  "file": "db/BKCtbss_SusNV_D1_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v3_rr1.wav",
+  "bytes": 3209708,
+  "hash": "249f36163d2073c10a9085072324ac90c427641d",
+  "file": "db/BKCtbss_SusNV_D1_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E0_v1_rr1.wav",
+  "bytes": 2852456,
+  "hash": "3ec46c827e37588c7f5eed288055e85b75171a08",
+  "file": "db/BKCtbss_SusNV_E0_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E0_v3_rr1.wav",
+  "bytes": 2341236,
+  "hash": "755166d7fa032b814274c2eb48f927069c20f03d",
+  "file": "db/BKCtbss_SusNV_E0_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav",
+  "bytes": 2824612,
+  "hash": "bfa40160c441f0b4ef4fb964a05434ba79513c10",
+  "file": "db/BKCtbss_SusNV_E1_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E1_v3_rr1.wav",
+  "bytes": 2356332,
+  "hash": "bfb7197f57602935e10486ad753a4bc20220bb2e",
+  "file": "db/BKCtbss_SusNV_E1_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E2_v1_rr1.wav",
+  "bytes": 1356572,
+  "hash": "b419330c6a748a8b4aa1cf2c3cffb04da87ec22a",
+  "file": "db/BKCtbss_SusNV_E2_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_E2_v3_rr1.wav",
+  "bytes": 1277060,
+  "hash": "458b973c82eb8d06aa8df74744c388e9571aa324",
+  "file": "db/BKCtbss_SusNV_E2_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#0_v1_rr1.wav",
+  "bytes": 2224156,
+  "hash": "6ad421289478178f9e3bec82ae206bebb7ce5292",
+  "file": "db/BKCtbss_SusNV_F#0_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#0_v3_rr1.wav",
+  "bytes": 2295924,
+  "hash": "51a849123c202178bccee68191009a1a862cd3e1",
+  "file": "db/BKCtbss_SusNV_F#0_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#1_v1_rr1.wav",
+  "bytes": 1322048,
+  "hash": "7bcbf7236cdee6c05b998b43bfe3d845d8a07837",
+  "file": "db/BKCtbss_SusNV_F#1_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_F#1_v3_rr1.wav",
+  "bytes": 1619688,
+  "hash": "a6681f7efe06d19894b0bdb03b7f15f04fe4c135",
+  "file": "db/BKCtbss_SusNV_F#1_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#1_v1_rr1.wav",
+  "bytes": 1342128,
+  "hash": "a7fb50754e56af940300a7af2f834f3635d2228d",
+  "file": "db/BKCtbss_SusNV_G#1_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#1_v3_rr1.wav",
+  "bytes": 1722468,
+  "hash": "6142b5a07c12982809119348f2633bc57ff8c400",
+  "file": "db/BKCtbss_SusNV_G#1_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#2_v1_rr1.wav",
+  "bytes": 1630016,
+  "hash": "c9eb10a6d480739d47e232f70f99b7441cd2ca4f",
+  "file": "db/BKCtbss_SusNV_G#2_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G#2_v3_rr1.wav",
+  "bytes": 1585864,
+  "hash": "95169c0f1fb4287e2b9bafb006912ba524dddac1",
+  "file": "db/BKCtbss_SusNV_G#2_v3_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav",
+  "bytes": 1881520,
+  "hash": "1a0f1864681c12fbc9a0dd8ca118754e95bb20c6",
+  "file": "db/BKCtbss_SusNV_G0_v1_rr1.flac"
+ },
+ {
+  "id": "db",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v3_rr1.wav",
+  "bytes": 1934328,
+  "hash": "d6a91ce81864ed75338f79038c55c57fd18d48bc",
+  "file": "db/BKCtbss_SusNV_G0_v3_rr1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+  "bytes": 763418,
+  "hash": "3e1fec71b531697030215d70a51889260324a225",
+  "file": "cpz/pizzT_A2_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav",
+  "bytes": 714926,
+  "hash": "2f0d3adf6cad8227f6c340d71a9b5597dfa6f319",
+  "file": "cpz/pizzT_A2_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_A2_v2_RR1.wav",
+  "bytes": 748484,
+  "hash": "72e0f0d5d328ff59c7b0227a451c1a226b892265",
+  "file": "cpz/pizzT_A2_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_A2_v2_RR2.wav",
+  "bytes": 757718,
+  "hash": "fa1956ce30140cf95d335c16a5d8986b53751c8e",
+  "file": "cpz/pizzT_A2_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav",
+  "bytes": 890366,
+  "hash": "a77d940699042d211e6e329d2331d95ca76842c8",
+  "file": "cpz/pizzT_B1_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav",
+  "bytes": 1005728,
+  "hash": "2ac3786f8de7fa92086cf2620d4acf0be60c0ae9",
+  "file": "cpz/pizzT_B1_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav",
+  "bytes": 1058144,
+  "hash": "4a241c20bb2cb76be13837019363537e85851f40",
+  "file": "cpz/pizzT_B1_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav",
+  "bytes": 851390,
+  "hash": "7792131afbc5bdc2e2e85ca070954a72239ef523",
+  "file": "cpz/pizzT_B1_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B3_v1_RR1.wav",
+  "bytes": 637034,
+  "hash": "9beeb61bac3f90a6031fc44df73203dca0128518",
+  "file": "cpz/pizzT_B3_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B3_v1_RR2.wav",
+  "bytes": 462368,
+  "hash": "c2336fd8d3a7f7d9267b0ec5124d6b7c2295522f",
+  "file": "cpz/pizzT_B3_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B3_v2_RR1.wav",
+  "bytes": 528038,
+  "hash": "37e30848e2c86eeb1a7fd6f704fc33b23c4afa4b",
+  "file": "cpz/pizzT_B3_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_B3_v2_RR2.wav",
+  "bytes": 498176,
+  "hash": "344e9c73227fb784fa182a14ad266c4ba9bf5398",
+  "file": "cpz/pizzT_B3_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav",
+  "bytes": 829634,
+  "hash": "c075a85b166054bbb9d1f900393a76f05f10a8b1",
+  "file": "cpz/pizzT_C1_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR2.wav",
+  "bytes": 858296,
+  "hash": "ab41bf7563e84434f5babc50dda270e92fdb89d2",
+  "file": "cpz/pizzT_C1_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C1_v2_RR1.wav",
+  "bytes": 981176,
+  "hash": "e863415fcc1daf43bb56c7ad2990774f66c1cb98",
+  "file": "cpz/pizzT_C1_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C1_v2_RR2.wav",
+  "bytes": 886544,
+  "hash": "a6030389c8d46bdbfdcb9954de2db56972743873",
+  "file": "cpz/pizzT_C1_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav",
+  "bytes": 704396,
+  "hash": "0e8a8a7eadd8ea2b5f009f70fd4b1c2e325ec137",
+  "file": "cpz/pizzT_C3_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C3_v1_RR2.wav",
+  "bytes": 668192,
+  "hash": "5f02b7ab2afbf1825bfef67c4b24516fa2136c0c",
+  "file": "cpz/pizzT_C3_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C3_v2_RR1.wav",
+  "bytes": 762122,
+  "hash": "a0a21bf7abdff541715f3c49df50ca0a3b5ef0f7",
+  "file": "cpz/pizzT_C3_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_C3_v2_RR2.wav",
+  "bytes": 717008,
+  "hash": "0f4fb38d9ece8c7ce5f2176b184c7695ff715540",
+  "file": "cpz/pizzT_C3_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav",
+  "bytes": 723014,
+  "hash": "602ef076ef3e60774a7a9d99450fbceaa7f4d24b",
+  "file": "cpz/pizzT_D2_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav",
+  "bytes": 769676,
+  "hash": "896b65e4cff10b895f49ecf50d3eb12bde14f341",
+  "file": "cpz/pizzT_D2_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D2_v2_RR1.wav",
+  "bytes": 770222,
+  "hash": "55891f1ec98c1742b27e0b7565c0ef2f027e9bbc",
+  "file": "cpz/pizzT_D2_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav",
+  "bytes": 686930,
+  "hash": "15d9901c6962456d98fa7e435e485df07bd39e3e",
+  "file": "cpz/pizzT_D2_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D4_v1_RR1.wav",
+  "bytes": 246806,
+  "hash": "d431933dfc477cab274a7ba5e17bbad5ab68f768",
+  "file": "cpz/pizzT_D4_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D4_v1_RR2.wav",
+  "bytes": 443942,
+  "hash": "1f45b6a4eff699b0104c9ad0461f1cb493f93926",
+  "file": "cpz/pizzT_D4_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D4_v2_RR1.wav",
+  "bytes": 345608,
+  "hash": "d8b97e0669415235b2d28ed65f247430264cc847",
+  "file": "cpz/pizzT_D4_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_D4_v2_RR2.wav",
+  "bytes": 264272,
+  "hash": "c4e580cdb994d107d7cc292e0c69e4cc7d7556b4",
+  "file": "cpz/pizzT_D4_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav",
+  "bytes": 842720,
+  "hash": "9678586affff8ef2973ef9da03259ba0132d1b67",
+  "file": "cpz/pizzT_E1_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR2.wav",
+  "bytes": 688292,
+  "hash": "9a4a5b9bd741c22fbd2646eed0bf48f839c8445d",
+  "file": "cpz/pizzT_E1_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav",
+  "bytes": 826130,
+  "hash": "7e8f2ebee318b74e00763e877c7da474511e3341",
+  "file": "cpz/pizzT_E1_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav",
+  "bytes": 1005260,
+  "hash": "0031262b33fb7a612eab5f7e42b7737600275eca",
+  "file": "cpz/pizzT_E1_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav",
+  "bytes": 512792,
+  "hash": "e25e4b7b69df776d59a8e66ce3c3203f02ca3b59",
+  "file": "cpz/pizzT_E3_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E3_v1_RR2.wav",
+  "bytes": 550814,
+  "hash": "a24e7e2f05f7aa3073c8ef0f641eadf33a1f7fed",
+  "file": "cpz/pizzT_E3_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E3_v2_RR1.wav",
+  "bytes": 613436,
+  "hash": "81e7e715c82c068767246b948aa5720bdacd61ba",
+  "file": "cpz/pizzT_E3_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_E3_v2_RR2.wav",
+  "bytes": 642656,
+  "hash": "3079bc3db63fa205a7e7beef171611877d1abc8b",
+  "file": "cpz/pizzT_E3_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav",
+  "bytes": 662600,
+  "hash": "65b06f53a4d2c449f38b30a22aeea6bf1ce814af",
+  "file": "cpz/pizzT_F2_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav",
+  "bytes": 446198,
+  "hash": "69b5bd25c32e439c69df8ce0623d767bcc98fd08",
+  "file": "cpz/pizzT_F2_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav",
+  "bytes": 479312,
+  "hash": "20c6e50e4f6e6d4e677a66989de22ebe44af9707",
+  "file": "cpz/pizzT_F2_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F2_v2_RR2.wav",
+  "bytes": 537716,
+  "hash": "d172b1efd4ed288c0be128c1360583756a5d04bd",
+  "file": "cpz/pizzT_F2_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F4_v1_RR1.wav",
+  "bytes": 231038,
+  "hash": "24895de3e0d59db4ba2f2905777d1d4cb1f3242f",
+  "file": "cpz/pizzT_F4_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F4_v1_RR2.wav",
+  "bytes": 241640,
+  "hash": "ece05cdbcb43e57d592e819806fe323395b68666",
+  "file": "cpz/pizzT_F4_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F4_v2_RR1.wav",
+  "bytes": 267632,
+  "hash": "5a5d41fbab07b45e1c15f8332ad3a9be98d9087c",
+  "file": "cpz/pizzT_F4_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_F4_v2_RR2.wav",
+  "bytes": 346466,
+  "hash": "3103fe64aa82efa50834f8060e6f869c70e74786",
+  "file": "cpz/pizzT_F4_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav",
+  "bytes": 852008,
+  "hash": "7a2e62d4053cf9d0260ededbe1b97b1963cdd1e0",
+  "file": "cpz/pizzT_G1_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav",
+  "bytes": 718130,
+  "hash": "1f424612f211f3360db750f4f1cbd5c7c25b6812",
+  "file": "cpz/pizzT_G1_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav",
+  "bytes": 884180,
+  "hash": "9e6b7510899020e0deffdf7cd84ebc207057ec27",
+  "file": "cpz/pizzT_G1_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav",
+  "bytes": 977798,
+  "hash": "dc1935483eda7148f8db4cc3b62d0f6dce23a4d6",
+  "file": "cpz/pizzT_G1_v2_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav",
+  "bytes": 746396,
+  "hash": "3e51a603e5395b476a41ebdcf91e2b6902fe5bfd",
+  "file": "cpz/pizzT_G3_v1_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G3_v1_RR2.wav",
+  "bytes": 719588,
+  "hash": "11b3dbf3c78e4ba6138d74a7001731d26f448a65",
+  "file": "cpz/pizzT_G3_v1_RR2.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G3_v2_RR1.wav",
+  "bytes": 720596,
+  "hash": "2aee48b5212697b6c897260d25c3ad31f6b8e8aa",
+  "file": "cpz/pizzT_G3_v2_RR1.flac"
+ },
+ {
+  "id": "cpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/pizzT/pizzT_G3_v2_RR2.wav",
+  "bytes": 762104,
+  "hash": "b9ff26a22c79a87e0967bea0a871c9c4dfd12b69",
+  "file": "cpz/pizzT_G3_v2_RR2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr1.wav",
+  "bytes": 344328,
+  "hash": "6b42c2b752ac8aa098fa512b1c068229036f9d55",
+  "file": "dpz/BKCtbss_Pizz_A#0_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v1_rr2.wav",
+  "bytes": 326372,
+  "hash": "74b090dd2b40841aa3657f35859ae5810ed3344e",
+  "file": "dpz/BKCtbss_Pizz_A#0_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr1.wav",
+  "bytes": 417360,
+  "hash": "b5525c15a77e1871feb42f70cc17a6650aee4355",
+  "file": "dpz/BKCtbss_Pizz_A#0_v3_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A#0_v3_rr2.wav",
+  "bytes": 458396,
+  "hash": "3bcb6e93918b0e8355867acfcaca87106e421b23",
+  "file": "dpz/BKCtbss_Pizz_A#0_v3_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+  "bytes": 623260,
+  "hash": "311a5027a127715530f1e723a21f7927d280d493",
+  "file": "dpz/BKCtbss_Pizz_A1_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav",
+  "bytes": 485472,
+  "hash": "4ccbcc407cdc07f124f6523d50778d8e77ac2aad",
+  "file": "dpz/BKCtbss_Pizz_A1_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav",
+  "bytes": 417472,
+  "hash": "c5bfef7aaa68a98928f172b8572711ea6ce8975d",
+  "file": "dpz/BKCtbss_Pizz_B2_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav",
+  "bytes": 332204,
+  "hash": "a36c908d3b8b07d9ecc0107d465ab391160e3c79",
+  "file": "dpz/BKCtbss_Pizz_B2_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav",
+  "bytes": 513824,
+  "hash": "16b7ca596182a49fe693b81ed925df8d2fc1be59",
+  "file": "dpz/BKCtbss_Pizz_C#2_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr2.wav",
+  "bytes": 498308,
+  "hash": "1538275fda063011eae150b531752b410186c2b6",
+  "file": "dpz/BKCtbss_Pizz_C#2_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+  "bytes": 270720,
+  "hash": "46a4f947083669e7281be98b16c89b434529ea9e",
+  "file": "dpz/BKCtbss_Pizz_C1_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr2.wav",
+  "bytes": 405984,
+  "hash": "aa16603fb7d318a87c47abf01e3ea321cdc78418",
+  "file": "dpz/BKCtbss_Pizz_C1_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
+  "bytes": 400396,
+  "hash": "eb8c1aa8049e386288b71b7678098352a0c8f037",
+  "file": "dpz/BKCtbss_Pizz_C1_v3_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
+  "bytes": 384920,
+  "hash": "974926b4eda1088bb5c7865de6712acc7803d304",
+  "file": "dpz/BKCtbss_Pizz_C1_v3_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav",
+  "bytes": 856252,
+  "hash": "623693ad1479a3e1da230fe62b8d012406412d86",
+  "file": "dpz/BKCtbss_Pizz_D1_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr2.wav",
+  "bytes": 1062672,
+  "hash": "6b66446765a55ddcad2fbfdf3b47fdc6737bc540",
+  "file": "dpz/BKCtbss_Pizz_D1_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav",
+  "bytes": 423964,
+  "hash": "8e025f9d9f072fd42a12ff27bad023f95016203f",
+  "file": "dpz/BKCtbss_Pizz_E0_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr2.wav",
+  "bytes": 412812,
+  "hash": "548f3bf22840c6477487df248e1a2d6417ad7175",
+  "file": "dpz/BKCtbss_Pizz_E0_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav",
+  "bytes": 901744,
+  "hash": "3258f6728cacc74c5ad6addadaa8a61cbb9d57cd",
+  "file": "dpz/BKCtbss_Pizz_E0_v3_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr2.wav",
+  "bytes": 908620,
+  "hash": "92da6c6d93f06c950cbf8ebd737947cc8cd02769",
+  "file": "dpz/BKCtbss_Pizz_E0_v3_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+  "bytes": 294356,
+  "hash": "da8962289a777507e94094c6dde7131916ca1b64",
+  "file": "dpz/BKCtbss_Pizz_E1_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr2.wav",
+  "bytes": 315292,
+  "hash": "3326b2b4ae5a4bc6156e7ec8ce5adaca94e867e5",
+  "file": "dpz/BKCtbss_Pizz_E1_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
+  "bytes": 518876,
+  "hash": "1cada4277b16b2eb8b240d4a6da4bbd3aca989a0",
+  "file": "dpz/BKCtbss_Pizz_E1_v3_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav",
+  "bytes": 445256,
+  "hash": "9033e53e840a4ca791ff0ae57bd1f171bc5a310c",
+  "file": "dpz/BKCtbss_Pizz_E1_v3_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav",
+  "bytes": 438040,
+  "hash": "ba882653db7ef6fcebc5dc0e373707cdca944e62",
+  "file": "dpz/BKCtbss_Pizz_E2_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr2.wav",
+  "bytes": 595380,
+  "hash": "0d330f46bca35ae676072455ab09bc1391ffdff7",
+  "file": "dpz/BKCtbss_Pizz_E2_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr1.wav",
+  "bytes": 256360,
+  "hash": "4578fd1b4f56290dc35ee453105e487efb3c5c67",
+  "file": "dpz/BKCtbss_Pizz_F#0_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v1_rr2.wav",
+  "bytes": 297240,
+  "hash": "d0a056d068a5c9e2b9e1ddbf1f309c80e617dc9f",
+  "file": "dpz/BKCtbss_Pizz_F#0_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr1.wav",
+  "bytes": 828940,
+  "hash": "4e6933681d86ea908000d9319e01db9858b499e1",
+  "file": "dpz/BKCtbss_Pizz_F#0_v3_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#0_v3_rr2.wav",
+  "bytes": 910664,
+  "hash": "09b455dcad902b0c725168f405e5635c580ed3f2",
+  "file": "dpz/BKCtbss_Pizz_F#0_v3_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav",
+  "bytes": 868632,
+  "hash": "757d0487bc7ad3461aac13cdce1999fabb3952b3",
+  "file": "dpz/BKCtbss_Pizz_F#1_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr2.wav",
+  "bytes": 1036836,
+  "hash": "9a7f711fd6039b0ba71e6061edfb7de9d7102a8a",
+  "file": "dpz/BKCtbss_Pizz_F#1_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr1.wav",
+  "bytes": 601752,
+  "hash": "1b3774619e9ae958177bc6bd4429d32fbef0c0c8",
+  "file": "dpz/BKCtbss_Pizz_G#1_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#1_v1_rr2.wav",
+  "bytes": 537212,
+  "hash": "51b5c8bbabf1760a072fc557652fb84bcaf827d8",
+  "file": "dpz/BKCtbss_Pizz_G#1_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr1.wav",
+  "bytes": 376048,
+  "hash": "b32004f92c141a30ba5e314dd0cc1d2687b92856",
+  "file": "dpz/BKCtbss_Pizz_G#2_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G#2_v1_rr2.wav",
+  "bytes": 273224,
+  "hash": "425eaabaf3d12ea8da780056e5e1a7ee4ddbde80",
+  "file": "dpz/BKCtbss_Pizz_G#2_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav",
+  "bytes": 169640,
+  "hash": "45d11b0a0545d59407f740b938461b205e8c91cb",
+  "file": "dpz/BKCtbss_Pizz_G0_v1_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr2.wav",
+  "bytes": 240624,
+  "hash": "968cf37ef77070e116c8f665d0242af1287530fc",
+  "file": "dpz/BKCtbss_Pizz_G0_v1_rr2.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+  "bytes": 636880,
+  "hash": "219542998cac263bb0b5bd03ab02fd6bbdcb3d21",
+  "file": "dpz/BKCtbss_Pizz_G0_v3_rr1.flac"
+ },
+ {
+  "id": "dpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav",
+  "bytes": 713924,
+  "hash": "09b63873d4e3070f2d0c513f69cb827ed83911c0",
+  "file": "dpz/BKCtbss_Pizz_G0_v3_rr2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_A2_v1_RR1.wav",
+  "bytes": 421418,
+  "hash": "01ed4d069a05a5077d0744c08db9af7c152702a6",
+  "file": "csp/spic_A2_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_A2_v1_RR2.wav",
+  "bytes": 356546,
+  "hash": "5ab7f2a2748a9c2c5544339393e04e2a15a12405",
+  "file": "csp/spic_A2_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_A2_v2_RR1.wav",
+  "bytes": 893588,
+  "hash": "6023bf05728d62289c152b3deb52f0e194dbf146",
+  "file": "csp/spic_A2_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_A2_v2_RR2.wav",
+  "bytes": 871292,
+  "hash": "6cf453f636aec69acaf3a67540560a6fb1b3a0c3",
+  "file": "csp/spic_A2_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B1_v1_RR1.wav",
+  "bytes": 460220,
+  "hash": "fdecb0155c8203ab685159463ed1bd64f853e98f",
+  "file": "csp/spic_B1_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B1_v1_RR2.wav",
+  "bytes": 503720,
+  "hash": "6e4aec99a9c0d7ae0304e9074f9892fd038c28e1",
+  "file": "csp/spic_B1_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B1_v2_RR1.wav",
+  "bytes": 476396,
+  "hash": "7ea6d7230a2c6c29cd6750c9ff3357edb6621ee5",
+  "file": "csp/spic_B1_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B1_v2_RR2.wav",
+  "bytes": 527474,
+  "hash": "3e68292dfe615f66e42cb2da40486beec4675e80",
+  "file": "csp/spic_B1_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B3_v1_RR1.wav",
+  "bytes": 404822,
+  "hash": "5ad1734300412278953e53b4003cb46c6dd2c81c",
+  "file": "csp/spic_B3_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B3_v1_RR2.wav",
+  "bytes": 368342,
+  "hash": "c5710589c9a29deb66f170d97893bca670c34ab0",
+  "file": "csp/spic_B3_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B3_v2_RR1.wav",
+  "bytes": 606824,
+  "hash": "15154d7fc1daef5b3a64ae37fe131a07c0264d92",
+  "file": "csp/spic_B3_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_B3_v2_RR2.wav",
+  "bytes": 595766,
+  "hash": "aee9180f6955adcbb3a616772a53ef898824cb81",
+  "file": "csp/spic_B3_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C1_v1_RR1.wav",
+  "bytes": 825956,
+  "hash": "6a4fa67a26dd26715083cfd79967695edac31e06",
+  "file": "csp/spic_C1_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C1_v1_RR2.wav",
+  "bytes": 851288,
+  "hash": "4a586d8c0a6238a46b5d349316add9f2a02c03e9",
+  "file": "csp/spic_C1_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C1_v2_RR1.wav",
+  "bytes": 853964,
+  "hash": "a8bd5d4e51a6c38c7ce1949cd1b50850eecb51e6",
+  "file": "csp/spic_C1_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C1_v2_RR2.wav",
+  "bytes": 926798,
+  "hash": "4ac53906d49989bb98b5c0deb549e1f2c33c9dea",
+  "file": "csp/spic_C1_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C3_v1_RR1.wav",
+  "bytes": 399308,
+  "hash": "cc9f933429d125d89238c28baa48ff64819563d0",
+  "file": "csp/spic_C3_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C3_v1_RR2.wav",
+  "bytes": 443348,
+  "hash": "d2ca393681c67a3f8de9a6a332ae253396f50350",
+  "file": "csp/spic_C3_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C3_v2_RR1.wav",
+  "bytes": 536360,
+  "hash": "44110289cbce539a41aabc50f6d48a665f563198",
+  "file": "csp/spic_C3_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_C3_v2_RR2.wav",
+  "bytes": 764744,
+  "hash": "ca63b74ef7bff88e4ed632f6032ead210f562079",
+  "file": "csp/spic_C3_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D2_v1_RR1.wav",
+  "bytes": 394016,
+  "hash": "d5424a07cdfa0213020f9d9b042baf25adca8e93",
+  "file": "csp/spic_D2_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D2_v1_RR2.wav",
+  "bytes": 371936,
+  "hash": "2257d013d9bef0761c28418069e69a95b7601486",
+  "file": "csp/spic_D2_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D2_v2_RR1.wav",
+  "bytes": 896108,
+  "hash": "feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c",
+  "file": "csp/spic_D2_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D2_v2_RR2.wav",
+  "bytes": 783068,
+  "hash": "7566f8e267570edcdcf2e1b8069b4e30baaef610",
+  "file": "csp/spic_D2_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D4_v1_RR1.wav",
+  "bytes": 344240,
+  "hash": "ce1cadfcdfe3929b5990b51f3b5afa446d5c3df6",
+  "file": "csp/spic_D4_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D4_v1_RR2.wav",
+  "bytes": 410558,
+  "hash": "f75159a874b88ba43971ccea9acd9ee61859faf6",
+  "file": "csp/spic_D4_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D4_v2_RR1.wav",
+  "bytes": 437876,
+  "hash": "d5eb423d25f48568b93920bc173d1c46b14c59be",
+  "file": "csp/spic_D4_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_D4_v2_RR2.wav",
+  "bytes": 401546,
+  "hash": "3de3959626e350483ab308ee73d1e522bf3cc619",
+  "file": "csp/spic_D4_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E1_v1_RR1.wav",
+  "bytes": 302264,
+  "hash": "3f0d96a12f2113b45e8d0233f6b46cb8a6990098",
+  "file": "csp/spic_E1_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E1_v1_RR2.wav",
+  "bytes": 359180,
+  "hash": "f03bd7f7287388076a058a48db359dc527c94497",
+  "file": "csp/spic_E1_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E1_v2_RR1.wav",
+  "bytes": 459140,
+  "hash": "9d40bd22e27a51218e404019a2b5920529cb2015",
+  "file": "csp/spic_E1_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E1_v2_RR2.wav",
+  "bytes": 494612,
+  "hash": "aa826bae797c1c9b5a4191859fd65321c93949c0",
+  "file": "csp/spic_E1_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E3_v1_RR1.wav",
+  "bytes": 358880,
+  "hash": "4d3a8ed35407f94b2681cb63edb88bb54ffef3c7",
+  "file": "csp/spic_E3_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E3_v1_RR2.wav",
+  "bytes": 309428,
+  "hash": "74f6d2222e5e0a673852d22c34c70f15c84d785f",
+  "file": "csp/spic_E3_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E3_v2_RR1.wav",
+  "bytes": 480080,
+  "hash": "fd37800c131511727ba9f633b14e3d6ddd9bd472",
+  "file": "csp/spic_E3_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_E3_v2_RR2.wav",
+  "bytes": 600680,
+  "hash": "8053f186261fb4247bdc5932c9cc932ca01ab7af",
+  "file": "csp/spic_E3_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F2_v1_RR1.wav",
+  "bytes": 286550,
+  "hash": "0e2f2654ecdedcf68f9c1b87985025fac5443a9d",
+  "file": "csp/spic_F2_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F2_v1_RR2.wav",
+  "bytes": 297674,
+  "hash": "b3a928c5183452964d7924dce232e30d671354f5",
+  "file": "csp/spic_F2_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F2_v2_RR1.wav",
+  "bytes": 339830,
+  "hash": "3c0258c27207d83e8f932c732c74534b077e3c08",
+  "file": "csp/spic_F2_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F2_v2_RR2.wav",
+  "bytes": 399308,
+  "hash": "a383e1f075923e4452286f07b4c1a2aae7b9a0b7",
+  "file": "csp/spic_F2_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F4_v1_RR1.wav",
+  "bytes": 207674,
+  "hash": "495455b4beaceb03b3b6a82581dbba80e1f55084",
+  "file": "csp/spic_F4_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F4_v1_RR2.wav",
+  "bytes": 233954,
+  "hash": "48cd5dc529137258bb24ddce10830aac476c5168",
+  "file": "csp/spic_F4_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F4_v2_RR1.wav",
+  "bytes": 204488,
+  "hash": "a35d1c7ef09388d1e047f89c6410aa8b320a8ef0",
+  "file": "csp/spic_F4_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_F4_v2_RR2.wav",
+  "bytes": 356792,
+  "hash": "109c3ea50bc7d1be36dc9f034aa3f09ca7a121cb",
+  "file": "csp/spic_F4_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G1_v1_RR1.wav",
+  "bytes": 567434,
+  "hash": "48331d770d78700e7681f681e99876531a07ce99",
+  "file": "csp/spic_G1_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G1_v1_RR2.wav",
+  "bytes": 495434,
+  "hash": "dc77aef2b1562bbf2e7cbf7ce886fe94b32647d3",
+  "file": "csp/spic_G1_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G1_v2_RR1.wav",
+  "bytes": 856028,
+  "hash": "373cf1dd9138334460fe9c108e31a3a257d22497",
+  "file": "csp/spic_G1_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G1_v2_RR2.wav",
+  "bytes": 755624,
+  "hash": "e09e531c9a46ac44547c6c040dc7073c12e8c3d3",
+  "file": "csp/spic_G1_v2_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G3_v1_RR1.wav",
+  "bytes": 359354,
+  "hash": "f206574780f7e1661c050244a36a198de0cff4b4",
+  "file": "csp/spic_G3_v1_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G3_v1_RR2.wav",
+  "bytes": 392348,
+  "hash": "ea163e3f86478b12c06ddab17b9fab7e5845110a",
+  "file": "csp/spic_G3_v1_RR2.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G3_v2_RR1.wav",
+  "bytes": 400208,
+  "hash": "6b4769050f1e77567fd60c15d7318e96b5ebbef1",
+  "file": "csp/spic_G3_v2_RR1.flac"
+ },
+ {
+  "id": "csp",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Cello Section/spic/spic_G3_v2_RR2.wav",
+  "bytes": 515834,
+  "hash": "10fb31cd9f4829f11a0e1747dfd8e0dd47dfb81e",
+  "file": "csp/spic_G3_v2_RR2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_A3_v1_rr1.wav",
+  "bytes": 172336,
+  "hash": "7e0fe9260ccaa6dc22332ff4b1e7ec376ac13a47",
+  "file": "vas/Violas_spic_A3_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_A3_v1_rr2.wav",
+  "bytes": 168272,
+  "hash": "7f071d51f17e778a57009ee5d7a9b008a8940196",
+  "file": "vas/Violas_spic_A3_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_A3_v2_rr1.wav",
+  "bytes": 213020,
+  "hash": "44b2193506505200a49ada7a335d3d1032f6a5d0",
+  "file": "vas/Violas_spic_A3_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_A3_v2_rr2.wav",
+  "bytes": 200880,
+  "hash": "354283e800b3fc5a4e2fd3dc078eb88fe700ffc4",
+  "file": "vas/Violas_spic_A3_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B2_v1_rr1.wav",
+  "bytes": 204768,
+  "hash": "00b1eb7ef0e9bda09f47a722bf516cfa313a944a",
+  "file": "vas/Violas_spic_B2_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B2_v1_rr2.wav",
+  "bytes": 206688,
+  "hash": "b5dafc0c0e8b185dbe682f73fff781d1df0fbc6e",
+  "file": "vas/Violas_spic_B2_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B2_v2_rr1.wav",
+  "bytes": 381464,
+  "hash": "0ca70c1a4810a6b40e2a3724aa36b94e2fd661b1",
+  "file": "vas/Violas_spic_B2_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B2_v2_rr2.wav",
+  "bytes": 348488,
+  "hash": "284597f40065c6ed8816d1007d22abe362d19169",
+  "file": "vas/Violas_spic_B2_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B4_v1_rr1.wav",
+  "bytes": 138912,
+  "hash": "f43c8dfe6acb756a3e4b4af6f66543bc683db0d7",
+  "file": "vas/Violas_spic_B4_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B4_v1_rr2.wav",
+  "bytes": 161560,
+  "hash": "303b63a9e49fbddb3f66d683f99f19b4229cb7aa",
+  "file": "vas/Violas_spic_B4_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B4_v2_rr1.wav",
+  "bytes": 193496,
+  "hash": "c0584aea529622c863396ab812e0c73a942de662",
+  "file": "vas/Violas_spic_B4_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_B4_v2_rr2.wav",
+  "bytes": 185408,
+  "hash": "aed906fb05ccf322816d4c4cc91003a067f84d0f",
+  "file": "vas/Violas_spic_B4_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C2_v1_rr1.wav",
+  "bytes": 480592,
+  "hash": "26546725ea33650be2efb4bb83d9412ef3a7fc7b",
+  "file": "vas/Violas_spic_C2_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C2_v1_rr2.wav",
+  "bytes": 458248,
+  "hash": "367346aaa0d3c3a7619da8fdf720d4d16cb3fdbf",
+  "file": "vas/Violas_spic_C2_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C2_v2_rr1.wav",
+  "bytes": 497616,
+  "hash": "1b8860fd1fc4a363b24ec7bbf6231059dc2e1eba",
+  "file": "vas/Violas_spic_C2_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C2_v2_rr2.wav",
+  "bytes": 547260,
+  "hash": "4d57d8817155c6bf2a9886f8f4900145bf9b7fa3",
+  "file": "vas/Violas_spic_C2_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C4_v1_rr1.wav",
+  "bytes": 157472,
+  "hash": "ddf5da12e45541bd16f2851ef2ed4c15647bec56",
+  "file": "vas/Violas_spic_C4_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C4_v1_rr2.wav",
+  "bytes": 136124,
+  "hash": "25f23648a77f06b60c6e959d4a3da0f3795330e1",
+  "file": "vas/Violas_spic_C4_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C4_v2_rr1.wav",
+  "bytes": 208272,
+  "hash": "cceb73f75e0edd3f55a486c81f8afa818dc13b64",
+  "file": "vas/Violas_spic_C4_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_C4_v2_rr2.wav",
+  "bytes": 208164,
+  "hash": "51d8d5401812ca82f22c34af429bde2ab014481f",
+  "file": "vas/Violas_spic_C4_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D3_v1_rr1.wav",
+  "bytes": 185208,
+  "hash": "c805f017e5c979e5c75deac8395f7ec02c02afc4",
+  "file": "vas/Violas_spic_D3_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D3_v1_rr2.wav",
+  "bytes": 196864,
+  "hash": "90be2e3ad0eb2bb667235cd1607db0018f9fdf26",
+  "file": "vas/Violas_spic_D3_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D3_v2_rr1.wav",
+  "bytes": 229276,
+  "hash": "c9a87c2769b0d900c8dcbc1f9bd4f9bd521eed53",
+  "file": "vas/Violas_spic_D3_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D3_v2_rr2.wav",
+  "bytes": 272300,
+  "hash": "02632aa236013435dbd9485a7eaf0f9f05312d04",
+  "file": "vas/Violas_spic_D3_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D5_v1_rr1.wav",
+  "bytes": 112036,
+  "hash": "b5c91075bf9267719d21c232bc3b6740463f4dbb",
+  "file": "vas/Violas_spic_D5_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D5_v1_rr2.wav",
+  "bytes": 98968,
+  "hash": "d5b32a7f72306872aecf34525512a46b588abbe9",
+  "file": "vas/Violas_spic_D5_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D5_v2_rr1.wav",
+  "bytes": 111808,
+  "hash": "4eb25b19317276dbcee9e5767144d4bda1c5034d",
+  "file": "vas/Violas_spic_D5_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_D5_v2_rr2.wav",
+  "bytes": 105384,
+  "hash": "d24469b8f8113af5fcae5ec0ddcc17ce3df3dfd7",
+  "file": "vas/Violas_spic_D5_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E2_v1_rr1.wav",
+  "bytes": 144364,
+  "hash": "3c273e443cec4eaab0087d572c7c991b163c5e64",
+  "file": "vas/Violas_spic_E2_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E2_v1_rr2.wav",
+  "bytes": 149048,
+  "hash": "fed0ed515a247ef69543639d3768db59a42e9fe3",
+  "file": "vas/Violas_spic_E2_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E2_v2_rr1.wav",
+  "bytes": 271708,
+  "hash": "6223e41ace2a4c3d1008d20793c6cbdb23e5f157",
+  "file": "vas/Violas_spic_E2_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E2_v2_rr2.wav",
+  "bytes": 214036,
+  "hash": "222008100682dbed82f52e914c5e8da38639c90b",
+  "file": "vas/Violas_spic_E2_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E4_v1_rr1.wav",
+  "bytes": 148856,
+  "hash": "c002f9119b08ca33e4753b3138c5889552b74843",
+  "file": "vas/Violas_spic_E4_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E4_v1_rr2.wav",
+  "bytes": 184864,
+  "hash": "02d309ba9380d73050699a1cbe979152961c9171",
+  "file": "vas/Violas_spic_E4_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E4_v2_rr1.wav",
+  "bytes": 216696,
+  "hash": "8674892c8fd5b3b767efff0384f7b510b00373aa",
+  "file": "vas/Violas_spic_E4_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_E4_v2_rr2.wav",
+  "bytes": 213756,
+  "hash": "d4be5ef49af97700e1431e0fa9728b8ff9857e57",
+  "file": "vas/Violas_spic_E4_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_F3_v1_rr1.wav",
+  "bytes": 125928,
+  "hash": "4e3bbfc1ed1bddecbf15bb1ac15488c4d9363d4b",
+  "file": "vas/Violas_spic_F3_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_F3_v1_rr2.wav",
+  "bytes": 127564,
+  "hash": "91ecd239a51a8e05d2d3342e00cacc9d2723db76",
+  "file": "vas/Violas_spic_F3_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_F3_v2_rr1.wav",
+  "bytes": 157156,
+  "hash": "5c04487955ce47d9f6851fee9da6bbfbd9b95051",
+  "file": "vas/Violas_spic_F3_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_F3_v2_rr2.wav",
+  "bytes": 139780,
+  "hash": "6933ddcd167f333374c969c416119964b8b2cf7a",
+  "file": "vas/Violas_spic_F3_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G2_v1_rr1.wav",
+  "bytes": 196048,
+  "hash": "0abf00c92f84da56264333829fe382b9935850a9",
+  "file": "vas/Violas_spic_G2_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G2_v1_rr2.wav",
+  "bytes": 137708,
+  "hash": "d02d3ee8a41945ae40687f9850c4c00a81a8c6af",
+  "file": "vas/Violas_spic_G2_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G2_v2_rr1.wav",
+  "bytes": 211020,
+  "hash": "93129efe05ce1337fde24d013057fa44a0ea831d",
+  "file": "vas/Violas_spic_G2_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G2_v2_rr2.wav",
+  "bytes": 248216,
+  "hash": "af42459a70f5b51345d79a6c4520add841c23c2c",
+  "file": "vas/Violas_spic_G2_v2_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G4_v1_rr1.wav",
+  "bytes": 177596,
+  "hash": "c59252833699782fb9d27dcf24e39a5a2c336621",
+  "file": "vas/Violas_spic_G4_v1_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G4_v1_rr2.wav",
+  "bytes": 157560,
+  "hash": "d7ef4c9ff8ec51480b8fb42453bd6b09b320e5ed",
+  "file": "vas/Violas_spic_G4_v1_rr2.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G4_v2_rr1.wav",
+  "bytes": 136532,
+  "hash": "89ef2e483a61ff8533a811c82b07f6044e595701",
+  "file": "vas/Violas_spic_G4_v2_rr1.flac"
+ },
+ {
+  "id": "vas",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Viola Section/spic/Violas_spic_G4_v2_rr2.wav",
+  "bytes": 139408,
+  "hash": "a407057a4fec9d652b3c3564631e5c2783574d1a",
+  "file": "vas/Violas_spic_G4_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr1.wav",
+  "bytes": 327090,
+  "hash": "a794cbe840ac88a90b2b23faee573f71e9ef1d91",
+  "file": "vs/VlnEns_Spic_A2_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr2.wav",
+  "bytes": 339302,
+  "hash": "ac8c4f4a4b596ff63600781a9356a94505391577",
+  "file": "vs/VlnEns_Spic_A2_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr1.wav",
+  "bytes": 347066,
+  "hash": "c1cfa82aa2b930acbacb8b1cbffc3a1158a3a0ad",
+  "file": "vs/VlnEns_Spic_A2_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr2.wav",
+  "bytes": 272346,
+  "hash": "b2f9297553bb58fdbc99b8119935d6fa215397d9",
+  "file": "vs/VlnEns_Spic_A2_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr1.wav",
+  "bytes": 167582,
+  "hash": "073f359ff4708b93240798353c79b98c7ba92833",
+  "file": "vs/VlnEns_Spic_A3_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr2.wav",
+  "bytes": 158622,
+  "hash": "4cd283726571e71438974e88361f6b0bc3c05746",
+  "file": "vs/VlnEns_Spic_A3_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
+  "bytes": 213126,
+  "hash": "fb4ac5e085c3d9e4a0623247a74004cbd8881f9b",
+  "file": "vs/VlnEns_Spic_A3_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr2.wav",
+  "bytes": 246210,
+  "hash": "c93c24bab8ebc7573a91f8763a665876f81febe0",
+  "file": "vs/VlnEns_Spic_A3_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr1.wav",
+  "bytes": 115554,
+  "hash": "21f5bd5721f3e9aa124ad55164127ef80d0caddb",
+  "file": "vs/VlnEns_Spic_B2_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr2.wav",
+  "bytes": 131774,
+  "hash": "367ddae427eb9a12a3a09a432cf6e09ecf941d11",
+  "file": "vs/VlnEns_Spic_B2_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr1.wav",
+  "bytes": 160826,
+  "hash": "11b255c4b3c717ce345ecf3eb0d98638d75e1b1d",
+  "file": "vs/VlnEns_Spic_B2_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr2.wav",
+  "bytes": 172390,
+  "hash": "a1aab1c6b72d88849f17c5ad5372f090f33ff8b9",
+  "file": "vs/VlnEns_Spic_B2_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr1.wav",
+  "bytes": 182342,
+  "hash": "47b96870f42bcba7ce40bf38d330f5a9a04ca580",
+  "file": "vs/VlnEns_Spic_B4_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr2.wav",
+  "bytes": 153682,
+  "hash": "f7d7acb3ee6c33acd24cf0712507a14cc33beecb",
+  "file": "vs/VlnEns_Spic_B4_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav",
+  "bytes": 199926,
+  "hash": "d91c54ffcecbef31708a0a9439907945f9843a08",
+  "file": "vs/VlnEns_Spic_B4_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr2.wav",
+  "bytes": 168810,
+  "hash": "3e8898b02d05583d87fdd634266f034ddb583acd",
+  "file": "vs/VlnEns_Spic_B4_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr1.wav",
+  "bytes": 130390,
+  "hash": "70a464d3dd61d21e36b209573475345f4e36b46b",
+  "file": "vs/VlnEns_Spic_C4_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr2.wav",
+  "bytes": 110434,
+  "hash": "6b6d5f9f694f94f6023e85d295d6fff6837373a7",
+  "file": "vs/VlnEns_Spic_C4_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+  "bytes": 167454,
+  "hash": "ae3b8629fbbdb12ca1c6627ecdc5c0228ecb9ed0",
+  "file": "vs/VlnEns_Spic_C4_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr2.wav",
+  "bytes": 124626,
+  "hash": "8ce6ba371c35d70704829e8923a0aab4621b1aa1",
+  "file": "vs/VlnEns_Spic_C4_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr1.wav",
+  "bytes": 212730,
+  "hash": "f23740af6543f553cf2e4483d6177f600bc6730d",
+  "file": "vs/VlnEns_Spic_D3_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr2.wav",
+  "bytes": 251726,
+  "hash": "a487a679c85544f696c2bec7e1915dbfb0503913",
+  "file": "vs/VlnEns_Spic_D3_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+  "bytes": 311850,
+  "hash": "4894f893f93143180d5234212d0440110dac0b8f",
+  "file": "vs/VlnEns_Spic_D3_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr2.wav",
+  "bytes": 290746,
+  "hash": "ec4376833eaffafb05c1895ed2f31b0f22552f57",
+  "file": "vs/VlnEns_Spic_D3_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr1.wav",
+  "bytes": 107654,
+  "hash": "c54eb32ceef868f25e37af20d9c22c2ee9017443",
+  "file": "vs/VlnEns_Spic_D5_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr2.wav",
+  "bytes": 124034,
+  "hash": "f186358c67a144532926b5c3c44ca559436b14dd",
+  "file": "vs/VlnEns_Spic_D5_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr1.wav",
+  "bytes": 136734,
+  "hash": "8eb20bdd3d40ecfc18e2e9c3e59a299710e86d60",
+  "file": "vs/VlnEns_Spic_D5_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr2.wav",
+  "bytes": 124686,
+  "hash": "828f82b17a84757411474bcd781897b2d42353a9",
+  "file": "vs/VlnEns_Spic_D5_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr1.wav",
+  "bytes": 87666,
+  "hash": "2449f9d5cd6337530ae52c06b92c0f99b5f81a7d",
+  "file": "vs/VlnEns_Spic_E4_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr2.wav",
+  "bytes": 183402,
+  "hash": "31306b62cd518bbe0d4e793c2c9eb598c06e9e73",
+  "file": "vs/VlnEns_Spic_E4_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
+  "bytes": 106314,
+  "hash": "f95512f43f61703daa2c436071627ef6b7bb6a9d",
+  "file": "vs/VlnEns_Spic_E4_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr2.wav",
+  "bytes": 134190,
+  "hash": "c9b02904df2283cf50b765e9b16c6ccfb4c78042",
+  "file": "vs/VlnEns_Spic_E4_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr1.wav",
+  "bytes": 126294,
+  "hash": "a1440411347da6c7ea3e2ea5e23d4ed5c65b5b98",
+  "file": "vs/VlnEns_Spic_F#3_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr2.wav",
+  "bytes": 112254,
+  "hash": "48ae2a53909309538a65e40184f4d0885b3dbe53",
+  "file": "vs/VlnEns_Spic_F#3_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr1.wav",
+  "bytes": 166870,
+  "hash": "f08c57a675190d1f562d4055b8fda58064f69cdc",
+  "file": "vs/VlnEns_Spic_F#3_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr2.wav",
+  "bytes": 192442,
+  "hash": "2e51e90cf6031974c73c1045a7c97f1e6587140b",
+  "file": "vs/VlnEns_Spic_F#3_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr1.wav",
+  "bytes": 544838,
+  "hash": "df1b9212691c50ed94ad3b04c6c06d4c3d72bbd9",
+  "file": "vs/VlnEns_Spic_G2_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr2.wav",
+  "bytes": 565874,
+  "hash": "3f58d27e4b2f99a20170a580412eb0199c08aea9",
+  "file": "vs/VlnEns_Spic_G2_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav",
+  "bytes": 435542,
+  "hash": "617e0e35885885eced13fb75f1d25603e52852ea",
+  "file": "vs/VlnEns_Spic_G2_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr2.wav",
+  "bytes": 428774,
+  "hash": "8f35c6ad7e74d6f48fb8d2fab89490f080b7b8c9",
+  "file": "vs/VlnEns_Spic_G2_v2_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr1.wav",
+  "bytes": 193166,
+  "hash": "6756b5aed1346ee2a4e775906977ef684e8a3627",
+  "file": "vs/VlnEns_Spic_G4_v1_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr2.wav",
+  "bytes": 221382,
+  "hash": "3bcc89bc715de8f6f17feccfb98cc5bb024e142e",
+  "file": "vs/VlnEns_Spic_G4_v1_rr2.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+  "bytes": 162898,
+  "hash": "59f932de2ed91cb8148b600a2a1a4fd0e0914421",
+  "file": "vs/VlnEns_Spic_G4_v2_rr1.flac"
+ },
+ {
+  "id": "vs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr2.wav",
+  "bytes": 154078,
+  "hash": "56f44b7808cbb5570dbdc90487f1dc1a5b398326",
+  "file": "vs/VlnEns_Spic_G4_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav",
+  "bytes": 220926,
+  "hash": "93b98c5260e23178abca15764e43b2d61f0ee86a",
+  "file": "vpz/VlnEns_Pizz_A2_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav",
+  "bytes": 247290,
+  "hash": "dbdb03af973cfbadefe9c6493dd37d3affaba346",
+  "file": "vpz/VlnEns_Pizz_A2_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav",
+  "bytes": 187354,
+  "hash": "67424af2bfc19cbac72eee6a8fdba6acebbf735e",
+  "file": "vpz/VlnEns_Pizz_A2_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav",
+  "bytes": 315758,
+  "hash": "537e430bb5d41680acb11848e489708bd6070b82",
+  "file": "vpz/VlnEns_Pizz_A2_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+  "bytes": 163490,
+  "hash": "06793268b9279f7cac16e997732515851e619173",
+  "file": "vpz/VlnEns_Pizz_A3_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav",
+  "bytes": 180382,
+  "hash": "e9e5a1ce6277be3cee527230e50923ec043d1bdc",
+  "file": "vpz/VlnEns_Pizz_A3_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav",
+  "bytes": 194010,
+  "hash": "251db5f874e4d431601a5f76b7a780cc1e5ef489",
+  "file": "vpz/VlnEns_Pizz_A3_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav",
+  "bytes": 205482,
+  "hash": "9e489802b42cd46908eb4244fa8383c287a29bc0",
+  "file": "vpz/VlnEns_Pizz_A3_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+  "bytes": 124886,
+  "hash": "3c5e8e9cc23e4832f7cd6e3b467e05edc8375761",
+  "file": "vpz/VlnEns_Pizz_B2_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav",
+  "bytes": 116098,
+  "hash": "aafef0e36416a366a75565897e7355b842814194",
+  "file": "vpz/VlnEns_Pizz_B2_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav",
+  "bytes": 180134,
+  "hash": "13603a872baf1c825d6f1adea446033872b3995e",
+  "file": "vpz/VlnEns_Pizz_B2_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav",
+  "bytes": 292378,
+  "hash": "1d3f09cec45d4ca9ffe3cde92a7122e05a805faa",
+  "file": "vpz/VlnEns_Pizz_B2_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav",
+  "bytes": 88054,
+  "hash": "a05d57ce0a3cf310aed9d9349c122a89e5394a0f",
+  "file": "vpz/VlnEns_Pizz_B4_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav",
+  "bytes": 92066,
+  "hash": "0fd7442a37efe97c44185386554bd03a9a980b03",
+  "file": "vpz/VlnEns_Pizz_B4_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav",
+  "bytes": 106362,
+  "hash": "521e295e499f4b578c6f31f5a26968b03beb77d5",
+  "file": "vpz/VlnEns_Pizz_B4_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav",
+  "bytes": 126302,
+  "hash": "27fcda44d85a84c72ceb69e29260457b6c19bee0",
+  "file": "vpz/VlnEns_Pizz_B4_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+  "bytes": 105914,
+  "hash": "435b07a8821b1ce9bc2c3347faa2304e0075b4c7",
+  "file": "vpz/VlnEns_Pizz_C4_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav",
+  "bytes": 122922,
+  "hash": "9c30ba07f8c7f032ffe9b385fa4f6c15a2f9338a",
+  "file": "vpz/VlnEns_Pizz_C4_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav",
+  "bytes": 184590,
+  "hash": "2321eac4b4d5b26823a89e56a98e232fc143e121",
+  "file": "vpz/VlnEns_Pizz_C4_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav",
+  "bytes": 197238,
+  "hash": "f5123c18b79f336e52489f57edf792768598d70d",
+  "file": "vpz/VlnEns_Pizz_C4_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+  "bytes": 280306,
+  "hash": "81edb847a315aaab80bcb96b0531554e5dcd7683",
+  "file": "vpz/VlnEns_Pizz_D3_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav",
+  "bytes": 375514,
+  "hash": "823cdc568bb895512620b025abd456f33e720e21",
+  "file": "vpz/VlnEns_Pizz_D3_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav",
+  "bytes": 391226,
+  "hash": "72d0589858c7bcd1e8c616c9ae5e384dd53851be",
+  "file": "vpz/VlnEns_Pizz_D3_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav",
+  "bytes": 410238,
+  "hash": "d4af565c80bcc9b5946eef87efc94040c3e2922d",
+  "file": "vpz/VlnEns_Pizz_D3_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav",
+  "bytes": 122870,
+  "hash": "c5757bfbc85366ee0fb73137a51f36bedbdb3503",
+  "file": "vpz/VlnEns_Pizz_D5_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav",
+  "bytes": 77634,
+  "hash": "fd683dfdf89fb6ba82366ebf7758a8164b9bd8fe",
+  "file": "vpz/VlnEns_Pizz_D5_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav",
+  "bytes": 113286,
+  "hash": "85833b67611f3bb3e1c082721d62269f305e0afa",
+  "file": "vpz/VlnEns_Pizz_D5_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav",
+  "bytes": 125806,
+  "hash": "e39ebc0f6a7a69115a1ebd1e123766ae1addb2d7",
+  "file": "vpz/VlnEns_Pizz_D5_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+  "bytes": 109318,
+  "hash": "c365d0d634fe675af05e97a90f427c8ed2152d26",
+  "file": "vpz/VlnEns_Pizz_E4_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav",
+  "bytes": 150326,
+  "hash": "158eb24a6e312d10ba81a15de1b8c5e71277aa72",
+  "file": "vpz/VlnEns_Pizz_E4_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav",
+  "bytes": 146742,
+  "hash": "34adeb666686974d1a7c2eab5ff6109014b96908",
+  "file": "vpz/VlnEns_Pizz_E4_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav",
+  "bytes": 167882,
+  "hash": "466e0a071c8a3e00baabda9db655447b30dab2aa",
+  "file": "vpz/VlnEns_Pizz_E4_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav",
+  "bytes": 197422,
+  "hash": "d8da392b5c5b778897eb9bc4e1e3ccb9cef06941",
+  "file": "vpz/VlnEns_Pizz_F#3_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav",
+  "bytes": 135562,
+  "hash": "b8876db06c7edbbbb828247458e79cb3e659e870",
+  "file": "vpz/VlnEns_Pizz_F#3_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav",
+  "bytes": 157066,
+  "hash": "db2ec270d423f9c4ef156bb11ad96c9d23a36883",
+  "file": "vpz/VlnEns_Pizz_F#3_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr2.wav",
+  "bytes": 176738,
+  "hash": "13050c58147c0ade173a32e1167d5c85cef1e082",
+  "file": "vpz/VlnEns_Pizz_F#3_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+  "bytes": 409242,
+  "hash": "4078199c3a83b088af2374801bf02a69a34e2692",
+  "file": "vpz/VlnEns_Pizz_G2_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav",
+  "bytes": 459646,
+  "hash": "ecdd5249b71aaf4147e9ee80f9f3e1221c6c46e1",
+  "file": "vpz/VlnEns_Pizz_G2_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav",
+  "bytes": 532010,
+  "hash": "3ec99d0f2abd24e4fc18cf5ce5db320d7974b0ba",
+  "file": "vpz/VlnEns_Pizz_G2_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav",
+  "bytes": 437694,
+  "hash": "a8787f3fd98f15b518fd21fb9a0d51e0ac0c397d",
+  "file": "vpz/VlnEns_Pizz_G2_v2_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+  "bytes": 148766,
+  "hash": "6854ee3feb04c2ad33290768f4704dee8d73edc1",
+  "file": "vpz/VlnEns_Pizz_G4_v1_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav",
+  "bytes": 82618,
+  "hash": "99ac3b68d02d9fec1d569132977d5954bca20b5c",
+  "file": "vpz/VlnEns_Pizz_G4_v1_rr2.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav",
+  "bytes": 184102,
+  "hash": "9a723d81746d3241c1adcea38fc925fed558c735",
+  "file": "vpz/VlnEns_Pizz_G4_v2_rr1.flac"
+ },
+ {
+  "id": "vpz",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav",
+  "bytes": 170178,
+  "hash": "bb9a2169ec4e0aae4645ca6009f94d16503ba1a0",
+  "file": "vpz/VlnEns_Pizz_G4_v2_rr2.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hand_rr1_Sum.wav",
+  "bytes": 205484,
+  "hash": "74752d50a1f86b25cc9a7f5c06c7d2420b27cfe7",
+  "file": "frame/HDrumL_Hand_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr1_Sum.wav",
+  "bytes": 305388,
+  "hash": "401c1638c3e7bf730a275575c64cc1e0658a3e17",
+  "file": "frame/HDrumL_HitMuted_v2_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr2_Sum.wav",
+  "bytes": 287200,
+  "hash": "5db6279874d8a968b4aa0aaa2ddbd9b075d05f2b",
+  "file": "frame/HDrumL_HitMuted_v2_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr1_Sum.wav",
+  "bytes": 301668,
+  "hash": "a743c67d21d32d085b5a77b7963042f102226a6b",
+  "file": "frame/HDrumL_HitMuted_v3_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr2_Sum.wav",
+  "bytes": 326976,
+  "hash": "543494a42c6293f8b334a3937e4f7180c64481c6",
+  "file": "frame/HDrumL_HitMuted_v3_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr1_Sum.wav",
+  "bytes": 659856,
+  "hash": "d1178f9bc9be4abd7d3e3b02916b232dafc8d470",
+  "file": "frame/HDrumL_Hit_v2_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr2_Sum.wav",
+  "bytes": 607780,
+  "hash": "9090f319d7f4952ecfcf2916bdbea76b39fd5d3c",
+  "file": "frame/HDrumL_Hit_v2_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr1_Sum.wav",
+  "bytes": 637712,
+  "hash": "d8b46cb21285d02b2c70a0dad1d4d9093ff6976f",
+  "file": "frame/HDrumL_Hit_v3_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr2_Sum.wav",
+  "bytes": 575896,
+  "hash": "9f9d14aa73f2a29ca4d33fb5599c8b84f7cf181b",
+  "file": "frame/HDrumL_Hit_v3_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hand_v1_rr1_Sum.wav",
+  "bytes": 148516,
+  "hash": "6bd3d9c9ad0d19c48cbda3ea21b3b4cec71e1ff7",
+  "file": "frame/HDrumS_Hand_v1_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr1_Sum.wav",
+  "bytes": 180420,
+  "hash": "bd9f1d43a89924036656ffde8560731b92491c7e",
+  "file": "frame/HDrumS_HitMuted_v2_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr2_Sum.wav",
+  "bytes": 164000,
+  "hash": "92f72fe4a897a229bf949263f5d5c9ad23d8c77d",
+  "file": "frame/HDrumS_HitMuted_v2_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr1_Sum.wav",
+  "bytes": 173168,
+  "hash": "3496c24a8450e4360640176247d21a70962e4179",
+  "file": "frame/HDrumS_HitMuted_v3_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr2_Sum.wav",
+  "bytes": 175876,
+  "hash": "a41cb6aa3152d09d5161a52db91fec2eaae95ed5",
+  "file": "frame/HDrumS_HitMuted_v3_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr1_Sum.wav",
+  "bytes": 456272,
+  "hash": "b476cd61f4b04c097a2f7e5448ecb418416f469b",
+  "file": "frame/HDrumS_Hit_v2_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr2_Sum.wav",
+  "bytes": 377260,
+  "hash": "14d6b9c218c0deeb46ee524b8c3c378a11b9ec2a",
+  "file": "frame/HDrumS_Hit_v2_rr2_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v3_rr1_Sum.wav",
+  "bytes": 370992,
+  "hash": "5e2ab60690c10767a56706dc42015c92a9bcf939",
+  "file": "frame/HDrumS_Hit_v3_rr1_Sum.flac"
+ },
+ {
+  "id": "frame",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v3_rr2_Sum.wav",
+  "bytes": 491912,
+  "hash": "5e21cb0502f58c9e431a1e4b90ac6fe0e96d1fe7",
+  "file": "frame/HDrumS_Hit_v3_rr2_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr1_Sum.wav",
+  "bytes": 281616,
+  "hash": "90e36064984ad741962e2f033e286bc16758b46c",
+  "file": "big/BDrumNew_hit_v2_rr1_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr2_Sum.wav",
+  "bytes": 302396,
+  "hash": "eb9b718cd1b75df824f30ae07405ba0a111f1be7",
+  "file": "big/BDrumNew_hit_v2_rr2_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr1_Sum.wav",
+  "bytes": 367124,
+  "hash": "5f068b40b13f887c170d574b916dd21927f545ca",
+  "file": "big/BDrumNew_hit_v3_rr1_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr2_Sum.wav",
+  "bytes": 354580,
+  "hash": "92756223015f024e235dc8a0543118cf048b7e82",
+  "file": "big/BDrumNew_hit_v3_rr2_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav",
+  "bytes": 588092,
+  "hash": "6a3b5a0fdc56be45b6188c026b2221c31ba8ecb4",
+  "file": "big/BDrumNew_hit_v5_rr1_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr2_Sum.wav",
+  "bytes": 614388,
+  "hash": "cb6a7fc6201c4466ab5ea2a0bc62359a04d2ca37",
+  "file": "big/BDrumNew_hit_v5_rr2_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav",
+  "bytes": 1105152,
+  "hash": "93ebf3571cef69c65ba1acba1d746e5bfa6c7db8",
+  "file": "big/BDrumNew_hit_v7_rr1_Sum.flac"
+ },
+ {
+  "id": "big",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav",
+  "bytes": 993988,
+  "hash": "b76f283f9fffd4ad4d32689424e8562292021791",
+  "file": "big/BDrumNew_hit_v7_rr2_Sum.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C5_01.wav",
+  "bytes": 1271310,
+  "hash": "db079c70946137f543820b6a6ac023d0afaac47c",
+  "file": "glk/glock_medium_C5_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C6_01.wav",
+  "bytes": 1271310,
+  "hash": "c02ff721d10eb3551372806653368f45ea5dc367",
+  "file": "glk/glock_medium_C6_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C7_01.wav",
+  "bytes": 492418,
+  "hash": "a0f4aff9ef7d73e49a16f4054ead1369a78572b0",
+  "file": "glk/glock_medium_C7_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G4_01.wav",
+  "bytes": 1271310,
+  "hash": "a7d9ca6c68e4c56327d83f0653ee3e16e4810265",
+  "file": "glk/glock_medium_G4_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G5_01.wav",
+  "bytes": 1226714,
+  "hash": "dbaf80bc3975016095de3a611a202b581931311c",
+  "file": "glk/glock_medium_G5_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G6_01.wav",
+  "bytes": 843122,
+  "hash": "e95738492bdc207b11ad32891a9a1ea090b6719e",
+  "file": "glk/glock_medium_G6_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C5_02.wav",
+  "bytes": 709206,
+  "hash": "b68621c4f4fc482284bc8e848ea2d2654366d49e",
+  "file": "glk/glock_soft_C5_02.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C6_01.wav",
+  "bytes": 706962,
+  "hash": "d3c777e9470ee9d4b1821817585967500fc34362",
+  "file": "glk/glock_soft_C6_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C7_03.wav",
+  "bytes": 706962,
+  "hash": "058b6acda9c40c9df19d8a911e79c0c4a60c3111",
+  "file": "glk/glock_soft_C7_03.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G4_01.wav",
+  "bytes": 706962,
+  "hash": "0fb4b3e2baea5685fa4bb29aba340781c0ab0077",
+  "file": "glk/glock_soft_G4_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G5_01.wav",
+  "bytes": 706962,
+  "hash": "2de4932c129eaacdb2ec9e6e9795cdf00e112cf7",
+  "file": "glk/glock_soft_G5_01.flac"
+ },
+ {
+  "id": "glk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G6_01.wav",
+  "bytes": 585962,
+  "hash": "36c308a3c51796da6754a53373787e818830de5b",
+  "file": "glk/glock_soft_G6_01.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_1.5s.wav",
+  "bytes": 2018122,
+  "hash": "e3c97b86a0673734204ecc3c667f6ec222ec865e",
+  "file": "cym/susCymb1_cresc_1.5s.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_2s.wav",
+  "bytes": 1837622,
+  "hash": "5375b5cb5abde0aecdeceb07411468fedaa06238",
+  "file": "cym/susCymb1_cresc_2s.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_4s.wav",
+  "bytes": 2291710,
+  "hash": "0e1de2b7a87d8873f177e123c6bb74436a236c0c",
+  "file": "cym/susCymb1_cresc_4s.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_7.5s.wav",
+  "bytes": 2991302,
+  "hash": "f1f88a207d2e40c7a7409d26de99c68acebbc00b",
+  "file": "cym/susCymb1_cresc_7.5s.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_f1.wav",
+  "bytes": 2046894,
+  "hash": "106a43a794c18fc88b4257c2b67a0bbcecf94607",
+  "file": "cym/susCymb1_hit_f1.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_mp1.wav",
+  "bytes": 1981318,
+  "hash": "1a66cc768a4595533aab424baf00fddfa316cfb9",
+  "file": "cym/susCymb1_hit_mp1.flac"
+ },
+ {
+  "id": "cym",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_pp1.wav",
+  "bytes": 1844706,
+  "hash": "c5cf725246c8d8c6550a7f5948d7eeafbcf9c2ea",
+  "file": "cym/susCymb1_hit_pp1.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav",
+  "bytes": 31556,
+  "hash": "d04a94860571471202fbf14cfcb4cc90a15ef873",
+  "file": "shk/Mid_ShakerHighFaster_Down_rr1.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Down_rr2.wav",
+  "bytes": 24012,
+  "hash": "45d0c9daa1e7891595c4134ae72ef9eedc0536eb",
+  "file": "shk/Mid_ShakerHighFaster_Down_rr2.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Up_rr1.wav",
+  "bytes": 32196,
+  "hash": "831b3482793512402dfd6f015d4a3d4abf432e49",
+  "file": "shk/Mid_ShakerHighFaster_Up_rr1.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Up_rr2.wav",
+  "bytes": 24672,
+  "hash": "9529768151bd8f7b17883ceb339f2d2386d32610",
+  "file": "shk/Mid_ShakerHighFaster_Up_rr2.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Down_rr1.wav",
+  "bytes": 29920,
+  "hash": "8a36588b7cd3ae89c74c0fde1a3f875b04c8e2b5",
+  "file": "shk/Mid_ShakerLowFaster_Down_rr1.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Down_rr2.wav",
+  "bytes": 20440,
+  "hash": "2ae540c44c8ae6606eff07d57817a7d3daf5b407",
+  "file": "shk/Mid_ShakerLowFaster_Down_rr2.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Up_rr1.wav",
+  "bytes": 21020,
+  "hash": "bd5135b8f390e37b9ad65c39aa0b3a15b87c311e",
+  "file": "shk/Mid_ShakerLowFaster_Up_rr1.flac"
+ },
+ {
+  "id": "shk",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerLowFaster_Up_rr2.wav",
+  "bytes": 14620,
+  "hash": "fd25af874cd4dd934faf670403182aa8a57d3a59",
+  "file": "shk/Mid_ShakerLowFaster_Up_rr2.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v1_rr1_Mid.wav",
+  "bytes": 338496,
+  "hash": "11c538acc0aee9abfd5087d6ff4866753f388b29",
+  "file": "tamb/Tamb1_Hit_v1_rr1_Mid.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav",
+  "bytes": 293256,
+  "hash": "aad955871ad59069036194cf73591a6930a91621",
+  "file": "tamb/Tamb1_Hit_v2_rr1_Mid.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v1_rr1_Mid.wav",
+  "bytes": 1849956,
+  "hash": "5b44d6dc12840bb0ba8e4df32cb8c17731f45864",
+  "file": "tamb/Tamb1_Roll_v1_rr1_Mid.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v2_rr1_Mid.wav",
+  "bytes": 1857924,
+  "hash": "1f2f6e3fea303a0ef56803aba007bd90777411ab",
+  "file": "tamb/Tamb1_Roll_v2_rr1_Mid.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v3_rr1_Mid.wav",
+  "bytes": 1711720,
+  "hash": "166dc98d6d1ea7e7e2baf98192482ea3404e39e7",
+  "file": "tamb/Tamb1_Roll_v3_rr1_Mid.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr1_Mid.wav",
+  "bytes": 258948,
+  "hash": "9ded39c0bc5bcfb2580a3fe77f2db043478b4d26",
+  "file": "tamb/Tamb1_Shake_rr1_Mid.flac"
+ },
+ {
+  "id": "tamb",
+  "lib": "vcsl",
+  "rev": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "src": "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Shake_rr2_Mid.wav",
+  "bytes": 237792,
+  "hash": "caa348100a957f734491c89d80fe8ad95192c97b",
+  "file": "tamb/Tamb1_Shake_rr2_Mid.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A3_v1_rr1.wav",
+  "bytes": 181484,
+  "hash": "908f547bf41f4c96f563a477d49729837512a21e",
+  "file": "svs/LLVln_spic_A3_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A3_v1_rr2.wav",
+  "bytes": 163712,
+  "hash": "62e4007089ee95bc0bb6d7564b25d7db5bde43f3",
+  "file": "svs/LLVln_spic_A3_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A3_v2_rr1.wav",
+  "bytes": 245852,
+  "hash": "1dea32d696864337efef8d8c6b0cd28adf1161d5",
+  "file": "svs/LLVln_spic_A3_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A3_v2_rr2.wav",
+  "bytes": 315832,
+  "hash": "decce7ea868ddf499e2e611f9814f0865cdf7a2a",
+  "file": "svs/LLVln_spic_A3_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A4_v1_rr1.wav",
+  "bytes": 243708,
+  "hash": "944b32b43f491ffdbc799411fc1835023c5c7468",
+  "file": "svs/LLVln_spic_A4_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A4_v1_rr2.wav",
+  "bytes": 235924,
+  "hash": "d795873816e42fa52865482d0e0dfe261c61e3b3",
+  "file": "svs/LLVln_spic_A4_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A4_v2_rr1.wav",
+  "bytes": 244532,
+  "hash": "9d34ba95a4f5e3d57cf41a9c4e70ed743e9763bb",
+  "file": "svs/LLVln_spic_A4_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_A4_v2_rr2.wav",
+  "bytes": 342108,
+  "hash": "5cbe11816807f935d8c622fe093502c4be99ce04",
+  "file": "svs/LLVln_spic_A4_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C3_v1_rr1.wav",
+  "bytes": 147328,
+  "hash": "c9abfda176f7c980a813cab215d8c7d9a7202702",
+  "file": "svs/LLVln_spic_C3_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C3_v1_rr2.wav",
+  "bytes": 143016,
+  "hash": "7296148d638da5a13dc7869e4c698447b0754f27",
+  "file": "svs/LLVln_spic_C3_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C3_v2_rr1.wav",
+  "bytes": 201628,
+  "hash": "2db2c5caa332b7f80ce3db072751ffb261e02507",
+  "file": "svs/LLVln_spic_C3_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C3_v2_rr2.wav",
+  "bytes": 208516,
+  "hash": "604935c00648d3cf3de3812d058116a2fea2e2b9",
+  "file": "svs/LLVln_spic_C3_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C4_v1_rr1.wav",
+  "bytes": 150832,
+  "hash": "e28743348f83c23fbacba710f2d0ca1efe1732be",
+  "file": "svs/LLVln_spic_C4_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C4_v1_rr2.wav",
+  "bytes": 158924,
+  "hash": "c4a85464d54132ebd749a4478e0eb0aebb105434",
+  "file": "svs/LLVln_spic_C4_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C4_v2_rr1.wav",
+  "bytes": 211868,
+  "hash": "9ba721d1e32ea23a21668fb93a20b8c7baba8552",
+  "file": "svs/LLVln_spic_C4_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_C4_v2_rr2.wav",
+  "bytes": 209452,
+  "hash": "7a236b75693dcf3334b0cbe315492b478a14a8d6",
+  "file": "svs/LLVln_spic_C4_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E3_v1_rr1.wav",
+  "bytes": 225092,
+  "hash": "8fa7ec4ed3489504ed74b6d93d5ae9d0f5ddb81c",
+  "file": "svs/LLVln_spic_E3_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E3_v1_rr2.wav",
+  "bytes": 220480,
+  "hash": "e6fb2b1addc8baf3136fcb76b43e8f554da64020",
+  "file": "svs/LLVln_spic_E3_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E3_v2_rr1.wav",
+  "bytes": 290760,
+  "hash": "9b62458ed0cf1d75d3f8b9c81d0a2bdb306ceee1",
+  "file": "svs/LLVln_spic_E3_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E3_v2_rr2.wav",
+  "bytes": 215624,
+  "hash": "77290d529a4f0d9618df5edeaed1fd33a08cee99",
+  "file": "svs/LLVln_spic_E3_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E4_v1_rr1.wav",
+  "bytes": 291860,
+  "hash": "253fda64fb563265822d6b4ba01aa3611e77607f",
+  "file": "svs/LLVln_spic_E4_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E4_v1_rr2.wav",
+  "bytes": 297672,
+  "hash": "9958739b6962455e04cd091ed5f2c5abcf5a14dc",
+  "file": "svs/LLVln_spic_E4_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E4_v2_rr1.wav",
+  "bytes": 326208,
+  "hash": "92f3ec662cf22a853c7742fc75a003239915eebc",
+  "file": "svs/LLVln_spic_E4_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_E4_v2_rr2.wav",
+  "bytes": 353820,
+  "hash": "b603d34101e30c725aaa4d13086c8e5fbee053cb",
+  "file": "svs/LLVln_spic_E4_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G3_v1_rr1.wav",
+  "bytes": 262440,
+  "hash": "cbd6597be4125472c37149341bba7864adb6c2bc",
+  "file": "svs/LLVln_spic_G3_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G3_v1_rr2.wav",
+  "bytes": 178892,
+  "hash": "51e5e0a2c564d4b2ff1ad9bcb04e33b23d610806",
+  "file": "svs/LLVln_spic_G3_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G3_v2_rr1.wav",
+  "bytes": 207440,
+  "hash": "48c6b41928f6b676c4b3372ef3bf7e271370566f",
+  "file": "svs/LLVln_spic_G3_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G3_v2_rr2.wav",
+  "bytes": 196268,
+  "hash": "46a505b3aaf448ae9849d015f84daeabffc02da4",
+  "file": "svs/LLVln_spic_G3_v2_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G4_v1_rr1.wav",
+  "bytes": 220868,
+  "hash": "2ffdb43df271a27a189ac6cdd94f4becdfcfd5c5",
+  "file": "svs/LLVln_spic_G4_v1_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G4_v1_rr2.wav",
+  "bytes": 199328,
+  "hash": "f762c40bb3f095821fb74b8601c729711830f943",
+  "file": "svs/LLVln_spic_G4_v1_rr2.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G4_v2_rr1.wav",
+  "bytes": 226544,
+  "hash": "2ab520fa524a0d3599ae6cc08ee2645cf3482efc",
+  "file": "svs/LLVln_spic_G4_v2_rr1.flac"
+ },
+ {
+  "id": "svs",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/spic/LLVln_spic_G4_v2_rr2.wav",
+  "bytes": 243868,
+  "hash": "bf2c7c53c19cae414f6b775ea6993513c0fd1bb6",
+  "file": "svs/LLVln_spic_G4_v2_rr2.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav",
+  "bytes": 2864482,
+  "hash": "82964f15bb0ca3d34dbdfdd43ad0148f9d8767af",
+  "file": "solo/LLVln_ArcoVib_A3_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav",
+  "bytes": 2911130,
+  "hash": "7122b440f4dbd148a81319fca1d04a550710cef3",
+  "file": "solo/LLVln_ArcoVib_A3_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav",
+  "bytes": 2488526,
+  "hash": "3155c72c1f9ea1518ddb6c1a20eb5c0a094bd537",
+  "file": "solo/LLVln_ArcoVib_A4_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav",
+  "bytes": 2612122,
+  "hash": "e8667671328e1cfcd769a7624c26fac133ad7b0f",
+  "file": "solo/LLVln_ArcoVib_A4_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav",
+  "bytes": 1986834,
+  "hash": "eebb9f220dc2a93557acc849d5dd3273b8f0ff8f",
+  "file": "solo/LLVln_ArcoVib_A5_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_p.wav",
+  "bytes": 2562122,
+  "hash": "5eb8185d8ca9b3f34110654c2779e587de513921",
+  "file": "solo/LLVln_ArcoVib_A5_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_f.wav",
+  "bytes": 2052254,
+  "hash": "c296065592b8adf9e12f51af9d003b7259ecc6e2",
+  "file": "solo/LLVln_ArcoVib_A6_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_p.wav",
+  "bytes": 2614110,
+  "hash": "32e4646793f68c897271fb7f97887c95dbaf59fc",
+  "file": "solo/LLVln_ArcoVib_A6_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav",
+  "bytes": 2334170,
+  "hash": "8a700075b7ae2f19c1c56108738324dfba6959e8",
+  "file": "solo/LLVln_ArcoVib_C4_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav",
+  "bytes": 3096650,
+  "hash": "9f876cafa572a8719e2e93fc994c5303992b8e62",
+  "file": "solo/LLVln_ArcoVib_C4_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+  "bytes": 2497990,
+  "hash": "93e9a2cf8106acc5e49ba18dab112c947473917f",
+  "file": "solo/LLVln_ArcoVib_C5_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav",
+  "bytes": 2498790,
+  "hash": "71f0671d77cf8b79ce1a18ba20d9661e24f086fc",
+  "file": "solo/LLVln_ArcoVib_C5_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav",
+  "bytes": 2162774,
+  "hash": "89f48f37313800df4c5901dc76b49b1c5c69e396",
+  "file": "solo/LLVln_ArcoVib_C6_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_p.wav",
+  "bytes": 2358906,
+  "hash": "33bc7e87816637462d6e174da9949eb9b5e45ef4",
+  "file": "solo/LLVln_ArcoVib_C6_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav",
+  "bytes": 2176486,
+  "hash": "2348056e211ef9b6d309f3718d8e4e49471f65ce",
+  "file": "solo/LLVln_ArcoVib_C7_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_p.wav",
+  "bytes": 2274706,
+  "hash": "bc1f4c13bb7c9693f7c5ef5a44bfe27463aa8cda",
+  "file": "solo/LLVln_ArcoVib_C7_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav",
+  "bytes": 2416566,
+  "hash": "6b1bcdf57513dd089a2172adc0ddbac4a335b3a0",
+  "file": "solo/LLVln_ArcoVib_E4_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav",
+  "bytes": 2600174,
+  "hash": "99279ebc21258ab48aae6eb63d1eb7538f28d306",
+  "file": "solo/LLVln_ArcoVib_E4_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav",
+  "bytes": 2365174,
+  "hash": "269658d510e82345227ac10d22f928cfae428c99",
+  "file": "solo/LLVln_ArcoVib_E5_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_p.wav",
+  "bytes": 2517094,
+  "hash": "670865e19772aceab538850ea7a0d1a86024d955",
+  "file": "solo/LLVln_ArcoVib_E5_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav",
+  "bytes": 2363554,
+  "hash": "26855bca28a7be29386cbd6db56d2ae6f7c3b66c",
+  "file": "solo/LLVln_ArcoVib_E6_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_p.wav",
+  "bytes": 2514702,
+  "hash": "52407eb061956458643424aa623998ee43ce5136",
+  "file": "solo/LLVln_ArcoVib_E6_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav",
+  "bytes": 2936890,
+  "hash": "a09b038528097878ad6b12d30da4ac1a227d5a98",
+  "file": "solo/LLVln_ArcoVib_G3_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_p.wav",
+  "bytes": 2788822,
+  "hash": "bc5f7d33610abbc3000f432562f36063f1d3d725",
+  "file": "solo/LLVln_ArcoVib_G3_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav",
+  "bytes": 2366050,
+  "hash": "f9c1a5547a7e062eb34ee6bef09e559d3839f46e",
+  "file": "solo/LLVln_ArcoVib_G4_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav",
+  "bytes": 2594066,
+  "hash": "7324564c663bf239802020287c217b27c76b8142",
+  "file": "solo/LLVln_ArcoVib_G4_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav",
+  "bytes": 2222106,
+  "hash": "f8745db337ebf8e82d59f90cea7c0f060a3615ce",
+  "file": "solo/LLVln_ArcoVib_G5_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_p.wav",
+  "bytes": 2596714,
+  "hash": "a0ac97ce56dcbfb7b622abd2aa3c61678053f791",
+  "file": "solo/LLVln_ArcoVib_G5_p.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav",
+  "bytes": 2164026,
+  "hash": "9bd2b0d9d6e5505a0c0ce0722bd10db7913ee97d",
+  "file": "solo/LLVln_ArcoVib_G6_f.flac"
+ },
+ {
+  "id": "solo",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_p.wav",
+  "bytes": 2417222,
+  "hash": "eca2508aa84cef89ee2002953d3b5f9867d53802",
+  "file": "solo/LLVln_ArcoVib_G6_p.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_A3_v1_1.wav",
+  "bytes": 2706216,
+  "hash": "b690a4d0006b73699176dd2fab82a9249966e33b",
+  "file": "fln/LDFlute_susNV_A3_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_A3_v3_1.wav",
+  "bytes": 2765718,
+  "hash": "75a6dbb605779e3eaef2a265b6857142211a5837",
+  "file": "fln/LDFlute_susNV_A3_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_A4_v1_1.wav",
+  "bytes": 3460842,
+  "hash": "3007213aa6264efe0619c7321bf2e8df7966b0a2",
+  "file": "fln/LDFlute_susNV_A4_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_A4_v3_1.wav",
+  "bytes": 2147490,
+  "hash": "fa6e9dc8429dc62ae37eb6e61cf63aed8ca38529",
+  "file": "fln/LDFlute_susNV_A4_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_A5_v1_1.wav",
+  "bytes": 2885970,
+  "hash": "3f6ea8e543310a6e97ed97ac5b74c9e53ee3b05e",
+  "file": "fln/LDFlute_susNV_A5_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_A5_v3_1.wav",
+  "bytes": 2100774,
+  "hash": "cbcfcd8aef190cf811e141bf9c602953a4c2d935",
+  "file": "fln/LDFlute_susNV_A5_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C3_v1_1.wav",
+  "bytes": 2642490,
+  "hash": "ac3b6e4b90480a5a64798c2c399f16ea95754015",
+  "file": "fln/LDFlute_susNV_C3_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C3_v3_1.wav",
+  "bytes": 2729730,
+  "hash": "18b1fa490327f38057a2edbaca4f000cffbf633d",
+  "file": "fln/LDFlute_susNV_C3_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C4_v1_1.wav",
+  "bytes": 2722056,
+  "hash": "ea9cc7ff40975e8d3917c6e8fa13f67167e142f2",
+  "file": "fln/LDFlute_susNV_C4_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C4_v3_1.wav",
+  "bytes": 2539512,
+  "hash": "850db1f598b5ba7a88ec2f929f8b832fb83cdd66",
+  "file": "fln/LDFlute_susNV_C4_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C5_v1_1.wav",
+  "bytes": 2491416,
+  "hash": "093129d6a876ce5f004279b2979894d0ed637a8d",
+  "file": "fln/LDFlute_susNV_C5_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C5_v2_1.wav",
+  "bytes": 2382720,
+  "hash": "c781084689262db0267e3b888ac9a9244f32dbd7",
+  "file": "fln/LDFlute_susNV_C5_v2_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_C6_v1_1.wav",
+  "bytes": 1618152,
+  "hash": "8b69c3cd65834619ad9c1389b3c9f8d50fab15f5",
+  "file": "fln/LDFlute_susNV_C6_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_E3_v1_1.wav",
+  "bytes": 2874126,
+  "hash": "7a921854e39f8addf99a4dc8e4b3f27e187142c2",
+  "file": "fln/LDFlute_susNV_E3_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_E3_v3_1.wav",
+  "bytes": 2814822,
+  "hash": "66390898fca3d96f65bbc2bffd26c55af56db11e",
+  "file": "fln/LDFlute_susNV_E3_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_E4_v1_1.wav",
+  "bytes": 2591256,
+  "hash": "3f351c4623be881464381ac8de2c3cfef99ac646",
+  "file": "fln/LDFlute_susNV_E4_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_E4_v3_1.wav",
+  "bytes": 2449278,
+  "hash": "67357c844a8c88034431d83438bd8ddea729e805",
+  "file": "fln/LDFlute_susNV_E4_v3_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_E5_v1_1.wav",
+  "bytes": 2956800,
+  "hash": "4017163d62316f9eb0a4a5d375de9f7d110dda64",
+  "file": "fln/LDFlute_susNV_E5_v1_1.flac"
+ },
+ {
+  "id": "fln",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/susNV/LDFlute_susNV_E5_v2_1.wav",
+  "bytes": 2121246,
+  "hash": "cc70b43ccea6a87ac5677483c206b7905d510874",
+  "file": "fln/LDFlute_susNV_E5_v2_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_A3_v1_1.wav",
+  "bytes": 2837844,
+  "hash": "5227a2e44dcafb78d9d265c6ccc5b2dd30627b8f",
+  "file": "flx/LDFlute_expvib_A3_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_A4_v1_1.wav",
+  "bytes": 3003534,
+  "hash": "f67d076c1fa9f038065543f21dbb060598ffe7a4",
+  "file": "flx/LDFlute_expvib_A4_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_A5_v1_1.wav",
+  "bytes": 2765178,
+  "hash": "92385acbf4146a08c4b835235900662e7bf8630c",
+  "file": "flx/LDFlute_expvib_A5_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_C3_v1_1.wav",
+  "bytes": 2642046,
+  "hash": "7ad5ee7616fa365c824764750947cd1c824858ff",
+  "file": "flx/LDFlute_expvib_C3_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_C4_v1_1.wav",
+  "bytes": 3142338,
+  "hash": "d0b324d952d80520a7201cf22ccc17891def64b7",
+  "file": "flx/LDFlute_expvib_C4_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_C5_v1_1.wav",
+  "bytes": 3190830,
+  "hash": "fed2a11c9f706d80d62c8ef4d7ef5073d816b3b9",
+  "file": "flx/LDFlute_expvib_C5_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_C5_v1_2.wav",
+  "bytes": 3282168,
+  "hash": "c920b4da8af0b6025f9d2d80e2dbfb6b82429d43",
+  "file": "flx/LDFlute_expvib_C5_v1_2.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_C6_v1_1.wav",
+  "bytes": 1091082,
+  "hash": "be2d5766070cb3d5d1ea657ec3f5c5f9083c0bd9",
+  "file": "flx/LDFlute_expvib_C6_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_C6_v1_2.wav",
+  "bytes": 1125240,
+  "hash": "e7668b7aaf41f471f03aefd27a8e4a6939bbb3fa",
+  "file": "flx/LDFlute_expvib_C6_v1_2.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_E3_v1_1.wav",
+  "bytes": 2136570,
+  "hash": "f5d3a85a9a3f656a8c57cd4ef0c1da1bfa701483",
+  "file": "flx/LDFlute_expvib_E3_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_E3_v1_2.wav",
+  "bytes": 2702592,
+  "hash": "e53892fd781ebf58125b829d4813f0828f8ca6de",
+  "file": "flx/LDFlute_expvib_E3_v1_2.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_E4_v1_1.wav",
+  "bytes": 2878710,
+  "hash": "f6fd2ab0aa0d9172a2124ef323c8d991bd2803ad",
+  "file": "flx/LDFlute_expvib_E4_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_E5_v1_1.wav",
+  "bytes": 2784102,
+  "hash": "d57a33ab9252b2566f055af066fced3f7acb34b9",
+  "file": "flx/LDFlute_expvib_E5_v1_1.flac"
+ },
+ {
+  "id": "flx",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Woodwinds/Flute/expvib/LDFlute_expvib_E5_v1_2.wav",
+  "bytes": 2575950,
+  "hash": "af05c846172ca955389d6f576475c20cc4a9c1f8",
+  "file": "flx/LDFlute_expvib_E5_v1_2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav",
+  "bytes": 2002132,
+  "hash": "b28d43995483f64a32dfaddbdd8769f8fd35ad89",
+  "file": "vt/VlnEns_Trem_A2_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_A2_v2.wav",
+  "bytes": 1543864,
+  "hash": "2a6c4a738e82fe0c29715a1ad23c4605b0bd13f6",
+  "file": "vt/VlnEns_Trem_A2_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_A3_v1.wav",
+  "bytes": 1702732,
+  "hash": "6ca230c6b393661456b0bd423171698ed0e6961e",
+  "file": "vt/VlnEns_Trem_A3_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav",
+  "bytes": 1469244,
+  "hash": "66d1023bfd02f10777084846c854141139e7db6d",
+  "file": "vt/VlnEns_Trem_A3_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_B2_v1.wav",
+  "bytes": 1777112,
+  "hash": "79681a92f03713cd267d3960e9523b42fb3525bd",
+  "file": "vt/VlnEns_Trem_B2_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_B2_v2.wav",
+  "bytes": 1682428,
+  "hash": "636136978b92eb10217260588dfd7e70f1c7334c",
+  "file": "vt/VlnEns_Trem_B2_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_B4_v1.wav",
+  "bytes": 1661532,
+  "hash": "e65a4bd927527566921ab8bf848dd2d93823c8e3",
+  "file": "vt/VlnEns_Trem_B4_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_B4_v2.wav",
+  "bytes": 1334516,
+  "hash": "2ef3f2574e116829c9a76ddfb8969a63971052f0",
+  "file": "vt/VlnEns_Trem_B4_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav",
+  "bytes": 1633776,
+  "hash": "09557ef0aacba149134d4d2a002810521040645d",
+  "file": "vt/VlnEns_Trem_C4_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_C4_v2.wav",
+  "bytes": 1432052,
+  "hash": "1e3ff9d3bfbada89c199fed5ec2ce59f00161d9c",
+  "file": "vt/VlnEns_Trem_C4_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav",
+  "bytes": 2316212,
+  "hash": "2e8354f7829d070b6a974c36c56bcc3544678ee4",
+  "file": "vt/VlnEns_Trem_D3_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav",
+  "bytes": 1802456,
+  "hash": "49809c75b1bc8a2aaf2ff41a258676a43de1ee20",
+  "file": "vt/VlnEns_Trem_D3_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_D5_v1.wav",
+  "bytes": 1404632,
+  "hash": "3f0242daabc16c55a28ff270861583a2b7318fc0",
+  "file": "vt/VlnEns_Trem_D5_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_D5_v2.wav",
+  "bytes": 1650800,
+  "hash": "2cc6241c28707d5b7628347f0d49bd5d2311acec",
+  "file": "vt/VlnEns_Trem_D5_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav",
+  "bytes": 1555896,
+  "hash": "79a43accef11a57dde4a39b6b7aef0d291834661",
+  "file": "vt/VlnEns_Trem_E4_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav",
+  "bytes": 1400056,
+  "hash": "d5c2c00f2317e4bab5b30052f0e0090371ffae93",
+  "file": "vt/VlnEns_Trem_E4_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav",
+  "bytes": 1829444,
+  "hash": "1384eeefa5ddd8423f47f492cdef76d3b0197e48",
+  "file": "vt/VlnEns_Trem_F#3_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav",
+  "bytes": 1937288,
+  "hash": "45da6cab10e5cc2581319f99f64f18cfbe6f35ed",
+  "file": "vt/VlnEns_Trem_G2_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_G2_v2.wav",
+  "bytes": 1850860,
+  "hash": "c33077784fb76dc501a7957af7f0d5e387de368c",
+  "file": "vt/VlnEns_Trem_G2_v2.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav",
+  "bytes": 1717532,
+  "hash": "7383ee7406104a63393ea279a73305b60b2e88fa",
+  "file": "vt/VlnEns_Trem_G4_v1.flac"
+ },
+ {
+  "id": "vt",
+  "lib": "vsco",
+  "rev": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "src": "Strings/Violin Section/Trem/VlnEns_Trem_G4_v2.wav",
+  "bytes": 1487868,
+  "hash": "773928f8f54d93b099250e1c70901928b8681f83",
+  "file": "vt/VlnEns_Trem_G4_v2.flac"
+ }
+]
